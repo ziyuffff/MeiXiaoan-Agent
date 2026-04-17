@@ -1,0 +1,96 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "4fd69d4a-89ee-4a94-a502-4d48c286b45e",
+  "files": [],
+  "subMetas": {
+    "241db": {
+      "importer": "gltf-mesh",
+      "uuid": "4fd69d4a-89ee-4a94-a502-4d48c286b45e@241db",
+      "displayName": "",
+      "id": "241db",
+      "name": "dragon.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 6174
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "dbd5a": {
+      "importer": "gltf-material",
+      "uuid": "4fd69d4a-89ee-4a94-a502-4d48c286b45e@dbd5a",
+      "displayName": "",
+      "id": "dbd5a",
+      "name": "dragon.material",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "e979f": {
+      "importer": "gltf-scene",
+      "uuid": "4fd69d4a-89ee-4a94-a502-4d48c286b45e@e979f",
+      "displayName": "",
+      "id": "e979f",
+      "name": "dragon.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "4fd69d4a-89ee-4a94-a502-4d48c286b45e@241db"
+      ],
+      "skeletons": [],
+      "textures": [],
+      "materials": [
+        "4fd69d4a-89ee-4a94-a502-4d48c286b45e@dbd5a"
+      ],
+      "scenes": [
+        "4fd69d4a-89ee-4a94-a502-4d48c286b45e@e979f"
+      ]
+    }
+  }
+}

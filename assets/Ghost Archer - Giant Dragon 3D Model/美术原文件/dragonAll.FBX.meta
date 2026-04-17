@@ -1,0 +1,138 @@
+{
+  "ver": "2.3.13",
+  "importer": "fbx",
+  "imported": true,
+  "uuid": "1e989cac-6809-472f-9456-6d9dc2f4d58e",
+  "files": [
+    "__original-animation-0.cconb"
+  ],
+  "subMetas": {
+    "241db": {
+      "importer": "gltf-mesh",
+      "uuid": "1e989cac-6809-472f-9456-6d9dc2f4d58e@241db",
+      "displayName": "",
+      "id": "241db",
+      "name": "dragon.mesh",
+      "userData": {
+        "gltfIndex": 0,
+        "triangleCount": 6174
+      },
+      "ver": "1.1.1",
+      "imported": true,
+      "files": [
+        ".bin",
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "73b7f": {
+      "importer": "gltf-animation",
+      "uuid": "1e989cac-6809-472f-9456-6d9dc2f4d58e@73b7f",
+      "displayName": "",
+      "id": "73b7f",
+      "name": "Take 001.animation",
+      "userData": {
+        "gltfIndex": 0,
+        "wrapMode": 2,
+        "sample": 30,
+        "span": {
+          "from": 0,
+          "to": 10
+        },
+        "events": []
+      },
+      "ver": "1.0.17",
+      "imported": true,
+      "files": [
+        ".cconb"
+      ],
+      "subMetas": {}
+    },
+    "438fe": {
+      "importer": "gltf-skeleton",
+      "uuid": "1e989cac-6809-472f-9456-6d9dc2f4d58e@438fe",
+      "displayName": "",
+      "id": "438fe",
+      "name": "UnnamedSkeleton.skeleton",
+      "userData": {
+        "gltfIndex": 0,
+        "jointsLength": 57
+      },
+      "ver": "1.0.1",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    },
+    "731eb": {
+      "importer": "gltf-scene",
+      "uuid": "1e989cac-6809-472f-9456-6d9dc2f4d58e@731eb",
+      "displayName": "",
+      "id": "731eb",
+      "name": "dragonAll.prefab",
+      "userData": {
+        "gltfIndex": 0
+      },
+      "ver": "1.0.14",
+      "imported": true,
+      "files": [
+        ".json"
+      ],
+      "subMetas": {}
+    }
+  },
+  "userData": {
+    "imageMetas": [],
+    "fbx": {
+      "smartMaterialEnabled": true
+    },
+    "animationImportSettings": [
+      {
+        "name": "Take 001",
+        "duration": 10,
+        "fps": 30,
+        "splits": [
+          {
+            "name": "Take 001",
+            "from": 0,
+            "to": 10,
+            "wrapMode": 2,
+            "previousId": "73b7f"
+          }
+        ]
+      }
+    ],
+    "lods": {
+      "enable": false,
+      "hasBuiltinLOD": false,
+      "options": [
+        {
+          "screenRatio": 0.25,
+          "faceCount": 1
+        },
+        {
+          "screenRatio": 0.125,
+          "faceCount": 0.25
+        },
+        {
+          "screenRatio": 0.01,
+          "faceCount": 0.1
+        }
+      ]
+    },
+    "assetFinder": {
+      "meshes": [
+        "1e989cac-6809-472f-9456-6d9dc2f4d58e@241db"
+      ],
+      "skeletons": [
+        "1e989cac-6809-472f-9456-6d9dc2f4d58e@438fe"
+      ],
+      "textures": [],
+      "materials": [],
+      "scenes": [
+        "1e989cac-6809-472f-9456-6d9dc2f4d58e@731eb"
+      ]
+    }
+  }
+}

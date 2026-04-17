@@ -1,0 +1,919 @@
+{
+  "version": "1.0.0",
+  "map": {
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model.meta": {
+      "time": 1751446381536.6987
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon.meta": {
+      "time": 1751446381536.6987
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件.meta": {
+      "time": 1751446381537.6978
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip.meta": {
+      "time": 1751446381537.6978
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf.meta": {
+      "time": 1751446381538.6992
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model": {
+      "time": 1751446381532.7004,
+      "uuid": "00311f01-4e91-4f56-afa2-8a917ed82bc7"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon": {
+      "time": 1751446377463.3384,
+      "uuid": "531bb634-591f-4892-98ac-9cfc1f46b931"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件": {
+      "time": 1751446381547.6997,
+      "uuid": "e3814c1d-a53d-4fd5-976d-c422833886b9"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip": {
+      "time": 1751446381548.7002,
+      "uuid": "1d8da42c-3ab2-4971-90a2-35817a65ffaa"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf": {
+      "time": 1751446381550.6982,
+      "uuid": "a7f62226-5c66-42a3-8cc3-5873eae15f6e"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.fbx.meta": {
+      "time": 1751446382508.845
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.jpg.meta": {
+      "time": 1751446381605.7
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.mtl.meta": {
+      "time": 1751446381569.6985
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.prefab.meta": {
+      "time": 1751446381603.6992
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\scene.scene.meta": {
+      "time": 1751446381600.6985
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.FBX.meta": {
+      "time": 1751446381824.4563
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.jpg.meta": {
+      "time": 1751446381685.6992
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.max.meta": {
+      "time": 1751446381647.699
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragonAll.FBX.meta": {
+      "time": 1751446382607.8677
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_All.max.meta": {
+      "time": 1751446381687.6985
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_attack.max.meta": {
+      "time": 1751446381691.6987
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_die.max.meta": {
+      "time": 1751446381693.699
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_idle.max.meta": {
+      "time": 1751446381695.6985
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_run.max.meta": {
+      "time": 1751446381698.7014
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_skin.max.meta": {
+      "time": 1751446381700.699
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\attack.bip.meta": {
+      "time": 1751446381702.6985
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\die.bip.meta": {
+      "time": 1751446381705.6992
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\idle.bip.meta": {
+      "time": 1751446381708.6987
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\run.bip.meta": {
+      "time": 1751446381710.699
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\attack.xaf.meta": {
+      "time": 1751446381713.6985
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\die.xaf.meta": {
+      "time": 1751446381715.7034
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\idle.xaf.meta": {
+      "time": 1751446381717.6992
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\run.xaf.meta": {
+      "time": 1751446381719.6987
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.mtl": {
+      "time": 1751446381560.7034,
+      "uuid": "5ef54e86-4f13-405c-9ae2-d50a9abc7d61"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\scene.scene": {
+      "time": 1751446381568.699,
+      "uuid": "87a98c7b-6402-4391-9397-19ad7d0dd3c1"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.prefab": {
+      "time": 1751446381598.7014,
+      "uuid": "ec67b26a-a7d0-407e-88db-f1ffc3ca4a5f"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.jpg": {
+      "time": 1751446377355.7441,
+      "uuid": "8367feb5-6bee-4370-b8d6-8a5a5fcc6a53"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.max": {
+      "time": 1751446377307.3867,
+      "uuid": "beec640d-c123-474d-b3d8-fc34f14410c0"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.jpg": {
+      "time": 1751446377228.1125,
+      "uuid": "6e0fbb9b-bbe4-4b1f-ad1d-290c13560c7b"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_All.max": {
+      "time": 1751446377268.8147,
+      "uuid": "06244e8a-2b66-4b98-b218-c802998bfff7"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_attack.max": {
+      "time": 1751446377203.1116,
+      "uuid": "e1bb6a08-2b94-4f8b-9cb6-efd13e5cd3da"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_die.max": {
+      "time": 1751446377296.378,
+      "uuid": "b155c9d7-5406-4bfc-a84b-e0eafb9f9541"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_idle.max": {
+      "time": 1751446377247.1113,
+      "uuid": "ace88b38-1d76-4aaa-9507-cf7bbe02d9c7"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_run.max": {
+      "time": 1751446377222.112,
+      "uuid": "e8d980ef-2ab9-48f1-b9cc-b30e0942faa2"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_skin.max": {
+      "time": 1751446377279.1953,
+      "uuid": "28d5159f-674b-457f-95c3-9179cf50a034"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\attack.bip": {
+      "time": 1751446377341.7444,
+      "uuid": "2cfa59c4-b8c3-4e5e-9f9f-7dd09d6508e8"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\die.bip": {
+      "time": 1751446377343.7449,
+      "uuid": "bd3f790d-b982-4d9e-bfff-780ffdf22fd4"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\idle.bip": {
+      "time": 1751446377344.7458,
+      "uuid": "16ee3dfc-f5a3-4cc6-9635-972f37c29bce"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\run.bip": {
+      "time": 1751446377339.7444,
+      "uuid": "dae7f681-9cd1-4949-85fd-153003477183"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\attack.xaf": {
+      "time": 1751446377337.7441,
+      "uuid": "58250757-aff1-40db-8aec-f2a3ec38d3c4"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\die.xaf": {
+      "time": 1751446377314.4055,
+      "uuid": "351bb3b3-c284-4bea-b254-33bf436bc2fe"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\idle.xaf": {
+      "time": 1751446377321.3967,
+      "uuid": "130d9836-1045-4f53-94af-4bd78c911470"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\run.xaf": {
+      "time": 1751446377328.3972,
+      "uuid": "2beb5bd6-7b8d-4138-91ff-8824985794c0"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.FBX": {
+      "time": 1751446377251.1118,
+      "uuid": "4fd69d4a-89ee-4a94-a502-4d48c286b45e"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.fbx": {
+      "time": 1751446377364.9392,
+      "uuid": "4f9ae863-6e2a-4f02-8306-15f22906bbe3"
+    },
+    "E:\\cocos\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragonAll.FBX": {
+      "time": 1751446377236.111,
+      "uuid": "1e989cac-6809-472f-9456-6d9dc2f4d58e"
+    },
+    "E:\\cocos\\dragon\\assets\\scene.scene.meta": {
+      "time": 1751339597539.3044
+    },
+    "E:\\cocos\\dragon\\assets\\scene.scene": {
+      "time": 1757640776796.771,
+      "uuid": "7b06393d-1e0f-4aa6-bd33-351a996e6d99"
+    },
+    "E:\\cocos\\dragon\\assets\\ani1ear.glb.meta": {
+      "time": 1756119735278.0142
+    },
+    "E:\\cocos\\dragon\\assets\\ani1ear.glb": {
+      "time": 1756094339229.4805,
+      "uuid": "d83f6298-d958-46b6-bf6b-9ae566e87c2b"
+    },
+    "E:\\cocos\\dragon\\assets\\animationbutton.ts.meta": {
+      "time": 1756125007518.3694
+    },
+    "E:\\cocos\\dragon\\assets\\animationbutton.ts": {
+      "time": 1756384589092.9229,
+      "uuid": "038f6e74-a85d-4cc4-bfa5-76a7d3a00cd4"
+    },
+    "E:\\cocos\\dragon\\assets\\resources.meta": {
+      "time": 1756128373719.0896
+    },
+    "E:\\cocos\\dragon\\assets\\resources": {
+      "time": 1757637497139.4795,
+      "uuid": "18836e63-c0ee-4f70-b036-ff9064a16417"
+    },
+    "E:\\cocos\\dragon\\assets\\resources\\audio.meta": {
+      "time": 1756128382648.1106
+    },
+    "E:\\cocos\\dragon\\assets\\resources\\audio": {
+      "time": 1757581082772.062,
+      "uuid": "005156fb-3d1f-4845-9636-1b259662e161"
+    },
+    "E:\\cocos\\dragon\\assets\\resources\\audio\\meixiaoan.wav.meta": {
+      "time": 1756128424513.2708
+    },
+    "E:\\cocos\\dragon\\assets\\resources\\audio\\meixiaoan.wav": {
+      "time": 1755866262973.4573,
+      "uuid": "c0eaf944-1826-49e9-8c2d-8ec4c1466cb7"
+    },
+    "E:\\cocos\\dragon\\assets\\chatservice.ts.meta": {
+      "time": 1753232683968.8616
+    },
+    "E:\\cocos\\dragon\\assets\\chatservice.ts": {
+      "time": 1757387991412.0547,
+      "uuid": "fee4a295-be42-4547-aaf4-5e931fadfae3"
+    },
+    "E:\\cocos\\dragon\\assets\\GameLogic.ts.meta": {
+      "time": 1756367152209.8293
+    },
+    "E:\\cocos\\dragon\\assets\\GameLogic.ts": {
+      "time": 1757580877533.9954,
+      "uuid": "2e54583c-6a5c-4b37-8495-c0c7e71e3450"
+    },
+    "E:\\cocos\\dragon\\assets\\TTSService.ts.meta": {
+      "time": 1756365565968.8247
+    },
+    "E:\\cocos\\dragon\\assets\\TTSService.ts": {
+      "time": 1757578510043.2957,
+      "uuid": "b13e8235-48d2-4deb-83c4-6457a5fdcbb5"
+    },
+    "E:\\cocos\\dragon\\assets\\resources\\enter_image_blown.png.meta": {
+      "time": 1757385733729.938
+    },
+    "E:\\cocos\\dragon\\assets\\resources\\enter_image_blown.png": {
+      "time": 1756690454803.6873,
+      "uuid": "dc00c426-874e-4c1c-a4e7-a25f7f55ebd0"
+    },
+    "E:\\cocos\\dragon\\assets\\button_send.png.meta": {
+      "time": 1757386290537.8318
+    },
+    "E:\\cocos\\dragon\\assets\\button_send.png": {
+      "time": 1757386289936.8318,
+      "uuid": "a6959664-2260-4920-b3a7-f4aeee5f535a"
+    },
+    "E:\\cocos\\dragon\\assets\\button_send(1).png.meta": {
+      "time": 1757386301607.6023
+    },
+    "E:\\cocos\\dragon\\assets\\button_send(1).png": {
+      "time": 1757386280611.4407,
+      "uuid": "fec7f4b6-9a0c-4b84-966c-771aa79788ee"
+    },
+    "E:\\cocos\\dragon\\assets\\button_listen.png.meta": {
+      "time": 1757387323663.509
+    },
+    "E:\\cocos\\dragon\\assets\\button_listen.png": {
+      "time": 1756608323633.9856,
+      "uuid": "f8067c05-9118-42f8-8def-63885a395884"
+    },
+    "E:\\cocos\\dragon\\assets\\resources\\audio\\waitaudio.wav.meta": {
+      "time": 1757581082803.9302
+    },
+    "E:\\cocos\\dragon\\assets\\resources\\audio\\waitaudio.wav": {
+      "time": 1757580402552.8044,
+      "uuid": "e9183275-96f3-4466-ac08-25af23d91c06"
+    },
+    "E:\\cocos\\dragon\\assets\\resources\\BG.jpg.meta": {
+      "time": 1757637620803.2961
+    },
+    "E:\\cocos\\dragon\\assets\\resources\\BG.jpg": {
+      "time": 1757637415654.3284,
+      "uuid": "443b2559-bb09-40c4-b1a4-4920c89f1d18"
+    },
+    "E:\\cocos\\dragon\\assets\\TouchProbe.ts.meta": {
+      "time": 1757640727482.99
+    },
+    "E:\\cocos\\dragon\\assets\\TouchProbe.ts": {
+      "time": 1757640744026.7383,
+      "uuid": "b4e4c260-bad8-4517-bcfd-0e5cb4296f23"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model": {
+      "time": 1751446381532.7004,
+      "uuid": "00311f01-4e91-4f56-afa2-8a917ed82bc7"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources": {
+      "time": 1757646272172.46,
+      "uuid": "18836e63-c0ee-4f70-b036-ff9064a16417"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon": {
+      "time": 1751446377463.3384,
+      "uuid": "531bb634-591f-4892-98ac-9cfc1f46b931"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件": {
+      "time": 1751446381547.6997,
+      "uuid": "e3814c1d-a53d-4fd5-976d-c422833886b9"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\audio": {
+      "time": 1757581082772.062,
+      "uuid": "005156fb-3d1f-4845-9636-1b259662e161"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip": {
+      "time": 1751446381548.7002,
+      "uuid": "1d8da42c-3ab2-4971-90a2-35817a65ffaa"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf": {
+      "time": 1751446381550.6982,
+      "uuid": "a7f62226-5c66-42a3-8cc3-5873eae15f6e"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model.meta": {
+      "time": 1751446381536.6987
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources.meta": {
+      "time": 1756128373719.0896
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon.meta": {
+      "time": 1751446381536.6987
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件.meta": {
+      "time": 1751446381537.6978
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\audio.meta": {
+      "time": 1756128382648.1106
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip.meta": {
+      "time": 1751446381537.6978
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf.meta": {
+      "time": 1751446381538.6992
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\ani1ear.glb": {
+      "time": 1756094339229.4805,
+      "uuid": "d83f6298-d958-46b6-bf6b-9ae566e87c2b"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\button_listen.png": {
+      "time": 1756608323633.9856,
+      "uuid": "f8067c05-9118-42f8-8def-63885a395884"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\button_send(1).png": {
+      "time": 1757386280611.4407,
+      "uuid": "fec7f4b6-9a0c-4b84-966c-771aa79788ee"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\button_send.png": {
+      "time": 1757386289936.8318,
+      "uuid": "a6959664-2260-4920-b3a7-f4aeee5f535a"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scene.scene": {
+      "time": 1757810469962.078,
+      "uuid": "7b06393d-1e0f-4aa6-bd33-351a996e6d99"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\BG.jpg": {
+      "time": 1757637415654.3284,
+      "uuid": "443b2559-bb09-40c4-b1a4-4920c89f1d18"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\enter_image_blown.png": {
+      "time": 1756690454803.6873,
+      "uuid": "dc00c426-874e-4c1c-a4e7-a25f7f55ebd0"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.fbx": {
+      "time": 1751446377364.9392,
+      "uuid": "4f9ae863-6e2a-4f02-8306-15f22906bbe3"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.jpg": {
+      "time": 1751446377355.7441,
+      "uuid": "8367feb5-6bee-4370-b8d6-8a5a5fcc6a53"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.mtl": {
+      "time": 1751446381560.7034,
+      "uuid": "5ef54e86-4f13-405c-9ae2-d50a9abc7d61"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.prefab": {
+      "time": 1751446381598.7014,
+      "uuid": "ec67b26a-a7d0-407e-88db-f1ffc3ca4a5f"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\scene.scene": {
+      "time": 1751446381568.699,
+      "uuid": "87a98c7b-6402-4391-9397-19ad7d0dd3c1"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.FBX": {
+      "time": 1751446377251.1118,
+      "uuid": "4fd69d4a-89ee-4a94-a502-4d48c286b45e"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.jpg": {
+      "time": 1751446377228.1125,
+      "uuid": "6e0fbb9b-bbe4-4b1f-ad1d-290c13560c7b"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.max": {
+      "time": 1751446377307.3867,
+      "uuid": "beec640d-c123-474d-b3d8-fc34f14410c0"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragonAll.FBX": {
+      "time": 1751446377236.111,
+      "uuid": "1e989cac-6809-472f-9456-6d9dc2f4d58e"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_All.max": {
+      "time": 1751446377268.8147,
+      "uuid": "06244e8a-2b66-4b98-b218-c802998bfff7"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_attack.max": {
+      "time": 1751446377203.1116,
+      "uuid": "e1bb6a08-2b94-4f8b-9cb6-efd13e5cd3da"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_die.max": {
+      "time": 1751446377296.378,
+      "uuid": "b155c9d7-5406-4bfc-a84b-e0eafb9f9541"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_idle.max": {
+      "time": 1751446377247.1113,
+      "uuid": "ace88b38-1d76-4aaa-9507-cf7bbe02d9c7"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_run.max": {
+      "time": 1751446377222.112,
+      "uuid": "e8d980ef-2ab9-48f1-b9cc-b30e0942faa2"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_skin.max": {
+      "time": 1751446377279.1953,
+      "uuid": "28d5159f-674b-457f-95c3-9179cf50a034"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\audio\\meixiaoan.wav": {
+      "time": 1755866262973.4573,
+      "uuid": "c0eaf944-1826-49e9-8c2d-8ec4c1466cb7"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\audio\\waitaudio.wav": {
+      "time": 1757580402552.8044,
+      "uuid": "e9183275-96f3-4466-ac08-25af23d91c06"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\attack.bip": {
+      "time": 1751446377341.7444,
+      "uuid": "2cfa59c4-b8c3-4e5e-9f9f-7dd09d6508e8"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\die.bip": {
+      "time": 1751446377343.7449,
+      "uuid": "bd3f790d-b982-4d9e-bfff-780ffdf22fd4"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\idle.bip": {
+      "time": 1751446377344.7458,
+      "uuid": "16ee3dfc-f5a3-4cc6-9635-972f37c29bce"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\run.bip": {
+      "time": 1751446377339.7444,
+      "uuid": "dae7f681-9cd1-4949-85fd-153003477183"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\attack.xaf": {
+      "time": 1751446377337.7441,
+      "uuid": "58250757-aff1-40db-8aec-f2a3ec38d3c4"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\die.xaf": {
+      "time": 1751446377314.4055,
+      "uuid": "351bb3b3-c284-4bea-b254-33bf436bc2fe"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\idle.xaf": {
+      "time": 1751446377321.3967,
+      "uuid": "130d9836-1045-4f53-94af-4bd78c911470"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\run.xaf": {
+      "time": 1751446377328.3972,
+      "uuid": "2beb5bd6-7b8d-4138-91ff-8824985794c0"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scene.scene.meta": {
+      "time": 1751339597539.3044
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\button_listen.png.meta": {
+      "time": 1757387323663.509
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\button_send.png.meta": {
+      "time": 1757386290537.8318
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\button_send(1).png.meta": {
+      "time": 1757386301607.6023
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\BG.jpg.meta": {
+      "time": 1757637620803.2961
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.mtl.meta": {
+      "time": 1751446381569.6985
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.jpg.meta": {
+      "time": 1751446381605.7
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\enter_image_blown.png.meta": {
+      "time": 1757385733729.938
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.prefab.meta": {
+      "time": 1751446381603.6992
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\scene.scene.meta": {
+      "time": 1751446381600.6985
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.max.meta": {
+      "time": 1751446381647.699
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.jpg.meta": {
+      "time": 1751446381685.6992
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_All.max.meta": {
+      "time": 1751446381687.6985
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_attack.max.meta": {
+      "time": 1751446381691.6987
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_die.max.meta": {
+      "time": 1751446381693.699
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_idle.max.meta": {
+      "time": 1751446381695.6985
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_run.max.meta": {
+      "time": 1751446381698.7014
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon_skin.max.meta": {
+      "time": 1751446381700.699
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\audio\\meixiaoan.wav.meta": {
+      "time": 1756128424513.2708
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragon.FBX.meta": {
+      "time": 1751446381824.4563
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\ani1ear.glb.meta": {
+      "time": 1756119735278.0142
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\attack.bip.meta": {
+      "time": 1751446381702.6985
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\die.bip.meta": {
+      "time": 1751446381705.6992
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\audio\\waitaudio.wav.meta": {
+      "time": 1757581082803.9302
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\idle.bip.meta": {
+      "time": 1751446381708.6987
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\bip\\run.bip.meta": {
+      "time": 1751446381710.699
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\attack.xaf.meta": {
+      "time": 1751446381713.6985
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\die.xaf.meta": {
+      "time": 1751446381715.7034
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\idle.xaf.meta": {
+      "time": 1751446381717.6992
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\xaf\\run.xaf.meta": {
+      "time": 1751446381719.6987
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\dragon\\dragon.fbx.meta": {
+      "time": 1751446382508.845
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Ghost Archer - Giant Dragon 3D Model\\美术原文件\\dragonAll.FBX.meta": {
+      "time": 1751446382607.8677
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts.meta": {
+      "time": 1757644739977.9253
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts": {
+      "time": 1757644761716.109,
+      "uuid": "6a0f3205-fd08-4957-8336-8e543a472cb4"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\chatservice.ts.meta": {
+      "time": 1753232683968.8616
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\chatservice.ts": {
+      "time": 1757387991412.0547,
+      "uuid": "fee4a295-be42-4547-aaf4-5e931fadfae3"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\GameLogic.ts.meta": {
+      "time": 1756367152209.8293
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\GameLogic.ts": {
+      "time": 1757580877533.9954,
+      "uuid": "2e54583c-6a5c-4b37-8495-c0c7e71e3450"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\TouchProbe.ts.meta": {
+      "time": 1757640727482.99
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\TouchProbe.ts": {
+      "time": 1757640744026.7383,
+      "uuid": "b4e4c260-bad8-4517-bcfd-0e5cb4296f23"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\TTSService.ts.meta": {
+      "time": 1756365565968.8247
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\TTSService.ts": {
+      "time": 1757578510043.2957,
+      "uuid": "b13e8235-48d2-4deb-83c4-6457a5fdcbb5"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\AIscripts.meta": {
+      "time": 1757644761722.3618
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\AIscripts": {
+      "time": 1757676412891.2888,
+      "uuid": "0d784bb2-3326-4d2d-b969-8d592c4e7088"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\AIscripts\\HotspotAnimClick.ts.meta": {
+      "time": 1757644769873.3909
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\AIscripts\\HotspotAnimClick.ts": {
+      "time": 1757673008158.3164,
+      "uuid": "affb5da4-34c8-453e-baa1-e51b716ea812"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res.meta": {
+      "time": 1757646272178.533
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res": {
+      "time": 1757670761393.7107,
+      "uuid": "cc18af21-436d-4d56-992f-fc9491d17e11"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\button_send_unusable.png.meta": {
+      "time": 1757646450522.7993
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\button_send_unusable.png": {
+      "time": 1756607847997.2957,
+      "uuid": "a4bb2337-aa1a-48b5-8e53-3393cbddba0a"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\enter_image_blown_right.png.meta": {
+      "time": 1757662945112.9316
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\enter_image_blown_right.png": {
+      "time": 1757662905684.5952,
+      "uuid": "278e7254-12a8-4701-8040-a850e0560a38"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\buttona_send.jpg.meta": {
+      "time": 1757666537695.156
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\buttona_send.jpg": {
+      "time": 1756859311425.2922,
+      "uuid": "f808c834-212a-46d3-8c32-c32a5f763009"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\button_send_transparent.png.meta": {
+      "time": 1757666978828.4531
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\button_send_transparent.png": {
+      "time": 1757666921596.8325,
+      "uuid": "7724bd94-5e68-44e2-a3fd-eaddd74f5461"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\tranbutton.png.meta": {
+      "time": 1757667709072.5957
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\tranbutton.png": {
+      "time": 1757667585324.4148,
+      "uuid": "0b360044-2619-44ae-8a9f-d1f497525765"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\tranbutton_unusable.png.meta": {
+      "time": 1757667917737.8594
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\tranbutton_unusable.png": {
+      "time": 1757667899055.2258,
+      "uuid": "6faa9e21-ba80-4b69-b9f5-ebf8300212ea"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Loading.scene.meta": {
+      "time": 1757670595211.678
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\Loading.scene": {
+      "time": 1757671776801.8452,
+      "uuid": "0227defa-3349-45a6-a4d0-cda11e3ea356"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\headimage.png.meta": {
+      "time": 1757670766886.6694
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\resources\\UI_res\\headimage.png": {
+      "time": 1756823143295.1816,
+      "uuid": "0732b29a-d743-449d-aae6-331e8bcda30a"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\AIscripts\\OneShotAnimButton.ts.meta": {
+      "time": 1757676412896.5908
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\scripts\\AIscripts\\OneShotAnimButton.ts": {
+      "time": 1757750786388.0195,
+      "uuid": "4f9b7356-176a-4446-81a8-facab85a4696"
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\AutoOneShotButtons.ts.meta": {
+      "time": 1756125007518.3694
+    },
+    "D:\\project_meian\\dragon_last\\dragon\\assets\\AutoOneShotButtons.ts": {
+      "time": 1757677775178.87,
+      "uuid": "038f6e74-a85d-4cc4-bfa5-76a7d3a00cd4"
+    }
+  },
+  "missing": {
+    "7b06393d-1e0f-4aa6-bd33-351a996e6d99": {
+      "path": "E:\\cocos\\dragon\\assets\\scene.scene",
+      "time": 1751446604105.7537,
+      "removeTime": 1751449449147
+    },
+    "e2e012c4-7c7c-4c9e-8c2d-896f734c678b": {
+      "path": "E:\\cocos\\dragon\\assets\\ModelAnimationController.ts",
+      "time": 1751454116545.5369,
+      "removeTime": 1756382176706
+    },
+    "add89373-2a81-42d5-9c77-50924a6d07c7": {
+      "path": "E:\\cocos\\dragon\\assets\\NewComponent.ts",
+      "time": 1756171214019.1958,
+      "removeTime": 1756181323664
+    },
+    "cdcc4ba6-5ae1-4633-87f4-ece11356689b": {
+      "path": "E:\\cocos\\dragon\\assets\\PlayButton.ts",
+      "time": 1756186404839.616,
+      "removeTime": 1756367947156
+    },
+    "330b9c7c-ecd6-48c6-bc8d-c9494ab70a77": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250825214732.wav",
+      "time": 1756129703375.812,
+      "removeTime": 1756364473692
+    },
+    "4e35a465-809c-4ff4-adb0-3ddbbe295716": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250825215754.wav",
+      "time": 1756130332512.6125,
+      "removeTime": 1756364473692
+    },
+    "37277e95-6c41-4fab-a039-e28364dfc824": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826081504.wav",
+      "time": 1756167353517.687,
+      "removeTime": 1756364473692
+    },
+    "5a179c6c-3cc2-462f-937b-c0223bdbcfc2": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826081843.wav",
+      "time": 1756167566412.1648,
+      "removeTime": 1756364473692
+    },
+    "8584f5c3-86d3-4283-bfaf-80c6eae3d633": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826083218.wav",
+      "time": 1756168434321.3794,
+      "removeTime": 1756364473692
+    },
+    "1fbc056e-4db0-4fc7-8953-31ad8ae72bfe": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826084918.wav",
+      "time": 1756169413690.9016,
+      "removeTime": 1756364473693
+    },
+    "bd63e4c0-57e1-4de7-9463-a42b4a947a11": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826085328.wav",
+      "time": 1756169674115.4285,
+      "removeTime": 1756364473693
+    },
+    "620f3df2-d152-472b-b3e0-b3aa95a3423f": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826085756.wav",
+      "time": 1756169948153.8945,
+      "removeTime": 1756364473693
+    },
+    "9f84f9ad-c5df-409e-b885-c22c708bfe2a": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826090303.wav",
+      "time": 1756170230711.8123,
+      "removeTime": 1756364473693
+    },
+    "34287d04-4ea4-4dfe-9e7b-c51951574bcb": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826122542.wav",
+      "time": 1756182387693.982,
+      "removeTime": 1756364473693
+    },
+    "95c60cec-48fb-4057-b70b-8eef19fba06d": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826122758.wav",
+      "time": 1756182520101.925,
+      "removeTime": 1756364473693
+    },
+    "08f9721c-2143-41c0-8201-c879f9a0296c": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826123038.wav",
+      "time": 1756182681712.3318,
+      "removeTime": 1756364473693
+    },
+    "4d9ed419-3c13-469e-8c30-71a620240274": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826123250.wav",
+      "time": 1756182864533.8418,
+      "removeTime": 1756364473693
+    },
+    "efc15a43-09b7-490c-9e2c-81e97727eb89": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826123411.wav",
+      "time": 1756182959931.827,
+      "removeTime": 1756364473693
+    },
+    "b9cc222b-a5e4-4ab1-bb5c-507ddb8e19b3": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826123450.wav",
+      "time": 1756183003047.8354,
+      "removeTime": 1756364473693
+    },
+    "2230fdb8-bce0-4774-a3b7-2b753e699971": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826123658.wav",
+      "time": 1756183062861.7039,
+      "removeTime": 1756364473693
+    },
+    "c1ac308d-a510-46d2-bac8-bfa02bcd2106": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826124403.wav",
+      "time": 1756183494067.1228,
+      "removeTime": 1756364473693
+    },
+    "81a117c1-e488-49b5-8e10-b8bfa2398ca7": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826125630.wav",
+      "time": 1756184282190.501,
+      "removeTime": 1756364473693
+    },
+    "70260be8-ae4d-4023-a7b0-dfa95aa3ba21": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826130456.wav",
+      "time": 1756184770552.9634,
+      "removeTime": 1756364473693
+    },
+    "4f25d072-5672-46c8-80e3-602445ce9bf8": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826131026.wav",
+      "time": 1756185079485.4702,
+      "removeTime": 1756364473693
+    },
+    "7813f4b9-4a96-46f1-9565-98e3bef545a5": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826131412.wav",
+      "time": 1756185291921.1597,
+      "removeTime": 1756364473693
+    },
+    "cbd76fd5-d85a-49cc-b5a8-dd136c1c327e": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826131757.wav",
+      "time": 1756185574043.8816,
+      "removeTime": 1756364473693
+    },
+    "d640cd42-7718-464a-a815-d00b0af136e0": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826132307.wav",
+      "time": 1756185827632.4421,
+      "removeTime": 1756364473693
+    },
+    "782ff80d-b0c5-4c58-9856-07c60873b3e4": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250826135552.wav",
+      "time": 1756188049456.309,
+      "removeTime": 1756364473693
+    },
+    "1437d56a-bd2b-4a13-957c-129fd4b98fde": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\20250828143652.wav",
+      "time": 1756363046230.4402,
+      "removeTime": 1756364473693
+    },
+    "385f6dda-0953-4a4b-9fb8-d2d3f4af717d": {
+      "path": "E:\\cocos\\dragon\\assets\\GameLogic1.ts",
+      "time": 1756128624846.7673,
+      "removeTime": 1756367737064
+    },
+    "1d5dad07-25aa-4663-a818-c5407437b9a0": {
+      "path": "E:\\cocos\\dragon\\assets\\AudioSourceControl.ts",
+      "time": 1755865784164.2144,
+      "removeTime": 1756367820675
+    },
+    "35ee32d4-f2c3-4dff-a4d1-157aa23b5bc7": {
+      "path": "E:\\cocos\\dragon\\assets\\TTSService.ts",
+      "time": 1756171028771.1843,
+      "removeTime": 1756367837672
+    },
+    "103bd7c8-3cef-4d77-8a2a-37e42d862e70": {
+      "path": "E:\\cocos\\dragon\\assets\\deepseekchat.ts",
+      "time": 1751453748781.4165,
+      "removeTime": 1756382218702
+    },
+    "dc00c426-874e-4c1c-a4e7-a25f7f55ebd0": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\enter_image_blown.png",
+      "time": 1756690454803.6873,
+      "removeTime": 1757385690679
+    },
+    "a84f026e-e27c-40b6-92e9-b55b29278caf": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\audio\\等待音频.wav",
+      "time": 1757580402552.8044,
+      "removeTime": 1757581082767
+    },
+    "443b2559-bb09-40c4-b1a4-4920c89f1d18": {
+      "path": "E:\\cocos\\dragon\\assets\\resources\\644097c7a13729da90272dcd7f7cb0fb.jpg",
+      "time": 1757637415654.3284,
+      "removeTime": 1757637497142
+    },
+    "b4e4c260-bad8-4517-bcfd-0e5cb4296f23": {
+      "path": "D:\\project_meian\\dragon_last\\dragon\\assets\\TouchProbe.ts",
+      "time": 1757640744026.7383,
+      "removeTime": 1757644749584
+    },
+    "fee4a295-be42-4547-aaf4-5e931fadfae3": {
+      "path": "D:\\project_meian\\dragon_last\\dragon\\assets\\chatservice.ts",
+      "time": 1757387991412.0547,
+      "removeTime": 1757644744647
+    },
+    "2e54583c-6a5c-4b37-8495-c0c7e71e3450": {
+      "path": "D:\\project_meian\\dragon_last\\dragon\\assets\\GameLogic.ts",
+      "time": 1757580877533.9954,
+      "removeTime": 1757644746798
+    },
+    "b13e8235-48d2-4deb-83c4-6457a5fdcbb5": {
+      "path": "D:\\project_meian\\dragon_last\\dragon\\assets\\TTSService.ts",
+      "time": 1757578510043.2957,
+      "removeTime": 1757644751316
+    },
+    "038f6e74-a85d-4cc4-bfa5-76a7d3a00cd4": {
+      "path": "D:\\project_meian\\dragon_last\\dragon\\assets\\animationbutton.ts",
+      "time": 1757677775178.87,
+      "removeTime": 1757677798260
+    }
+  }
+}

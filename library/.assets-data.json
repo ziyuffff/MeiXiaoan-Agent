@@ -1,0 +1,1155 @@
+{
+  "00311f01-4e91-4f56-afa2-8a917ed82bc7": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model",
+    "value": {},
+    "versionCode": 1
+  },
+  "531bb634-591f-4892-98ac-9cfc1f46b931": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon",
+    "value": {},
+    "versionCode": 1
+  },
+  "e3814c1d-a53d-4fd5-976d-c422833886b9": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件",
+    "value": {},
+    "versionCode": 1
+  },
+  "1d8da42c-3ab2-4971-90a2-35817a65ffaa": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/bip",
+    "value": {},
+    "versionCode": 1
+  },
+  "a7f62226-5c66-42a3-8cc3-5873eae15f6e": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/xaf",
+    "value": {},
+    "versionCode": 1
+  },
+  "4f9ae863-6e2a-4f02-8306-15f22906bbe3": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.fbx",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8367feb5-6bee-4370-b8d6-8a5a5fcc6a53": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "5ef54e86-4f13-405c-9ae2-d50a9abc7d61": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.mtl",
+    "value": {
+      "depends": [
+        "a7612b54-35e3-4238-a1a9-4a7b54635839",
+        "8367feb5-6bee-4370-b8d6-8a5a5fcc6a53@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "ec67b26a-a7d0-407e-88db-f1ffc3ca4a5f": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.prefab",
+    "value": {
+      "depends": [
+        "5ef54e86-4f13-405c-9ae2-d50a9abc7d61",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@241db",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@438fe",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@1f586",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@989ed",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@b4251",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@cf5ee"
+      ],
+      "dependScripts": []
+    },
+    "versionCode": 1
+  },
+  "87a98c7b-6402-4391-9397-19ad7d0dd3c1": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/scene.scene",
+    "value": {
+      "depends": [
+        "87a98c7b-6402-4391-9397-19ad7d0dd3c1",
+        "ec67b26a-a7d0-407e-88db-f1ffc3ca4a5f"
+      ],
+      "dependScripts": [
+        "CC3eba29-7abb-723a-f7ab-ae275e2277e8"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4fd69d4a-89ee-4a94-a502-4d48c286b45e": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon.FBX",
+    "value": {},
+    "versionCode": 1
+  },
+  "6e0fbb9b-bbe4-4b1f-ad1d-290c13560c7b": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "beec640d-c123-474d-b3d8-fc34f14410c0": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon.max",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "8367feb5-6bee-4370-b8d6-8a5a5fcc6a53@6c48a": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.jpg@6c48a",
+    "value": {
+      "depends": [
+        "8367feb5-6bee-4370-b8d6-8a5a5fcc6a53"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1e989cac-6809-472f-9456-6d9dc2f4d58e": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragonAll.FBX",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "06244e8a-2b66-4b98-b218-c802998bfff7": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon_All.max",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6e0fbb9b-bbe4-4b1f-ad1d-290c13560c7b@6c48a": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon.jpg@6c48a",
+    "value": {
+      "depends": [
+        "6e0fbb9b-bbe4-4b1f-ad1d-290c13560c7b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "e1bb6a08-2b94-4f8b-9cb6-efd13e5cd3da": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon_attack.max",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "b155c9d7-5406-4bfc-a84b-e0eafb9f9541": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon_die.max",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "ace88b38-1d76-4aaa-9507-cf7bbe02d9c7": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon_idle.max",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "e8d980ef-2ab9-48f1-b9cc-b30e0942faa2": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon_run.max",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "28d5159f-674b-457f-95c3-9179cf50a034": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon_skin.max",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2cfa59c4-b8c3-4e5e-9f9f-7dd09d6508e8": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/bip/attack.bip",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "bd3f790d-b982-4d9e-bfff-780ffdf22fd4": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/bip/die.bip",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "16ee3dfc-f5a3-4cc6-9635-972f37c29bce": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/bip/idle.bip",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "dae7f681-9cd1-4949-85fd-153003477183": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/bip/run.bip",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "58250757-aff1-40db-8aec-f2a3ec38d3c4": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/xaf/attack.xaf",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "351bb3b3-c284-4bea-b254-33bf436bc2fe": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/xaf/die.xaf",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "130d9836-1045-4f53-94af-4bd78c911470": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/xaf/idle.xaf",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "2beb5bd6-7b8d-4138-91ff-8824985794c0": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/xaf/run.xaf",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4fd69d4a-89ee-4a94-a502-4d48c286b45e@241db": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon.FBX@241db",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4fd69d4a-89ee-4a94-a502-4d48c286b45e@dbd5a": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon.FBX@dbd5a",
+    "value": {
+      "depends": [
+        "f648964e-8d32-41fc-9ac9-7a1e714dd17b"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4fd69d4a-89ee-4a94-a502-4d48c286b45e@e979f": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragon.FBX@e979f",
+    "value": {
+      "depends": [
+        "4fd69d4a-89ee-4a94-a502-4d48c286b45e@dbd5a",
+        "4fd69d4a-89ee-4a94-a502-4d48c286b45e@241db"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4f9ae863-6e2a-4f02-8306-15f22906bbe3@241db": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.fbx@241db",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4f9ae863-6e2a-4f02-8306-15f22906bbe3@1f586": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.fbx@1f586",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4f9ae863-6e2a-4f02-8306-15f22906bbe3@989ed": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.fbx@989ed",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4f9ae863-6e2a-4f02-8306-15f22906bbe3@b4251": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.fbx@b4251",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4f9ae863-6e2a-4f02-8306-15f22906bbe3@cf5ee": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.fbx@cf5ee",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4f9ae863-6e2a-4f02-8306-15f22906bbe3@438fe": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.fbx@438fe",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "4f9ae863-6e2a-4f02-8306-15f22906bbe3@ea6e2": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.fbx@ea6e2",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4f9ae863-6e2a-4f02-8306-15f22906bbe3@e979f": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/dragon.fbx@e979f",
+    "value": {
+      "depends": [
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@ea6e2",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@241db",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@438fe",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@1f586",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@989ed",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@b4251",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@cf5ee"
+      ]
+    },
+    "versionCode": 1
+  },
+  "1e989cac-6809-472f-9456-6d9dc2f4d58e@241db": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragonAll.FBX@241db",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1e989cac-6809-472f-9456-6d9dc2f4d58e@73b7f": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragonAll.FBX@73b7f",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1e989cac-6809-472f-9456-6d9dc2f4d58e@438fe": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragonAll.FBX@438fe",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "1e989cac-6809-472f-9456-6d9dc2f4d58e@731eb": {
+    "url": "db://assets/Ghost Archer - Giant Dragon 3D Model/美术原文件/dragonAll.FBX@731eb",
+    "value": {
+      "depends": [
+        "1e989cac-6809-472f-9456-6d9dc2f4d58e@241db",
+        "1e989cac-6809-472f-9456-6d9dc2f4d58e@438fe",
+        "1e989cac-6809-472f-9456-6d9dc2f4d58e@73b7f"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7b06393d-1e0f-4aa6-bd33-351a996e6d99": {
+    "url": "db://assets/scene.scene",
+    "value": {
+      "depends": [
+        "7b06393d-1e0f-4aa6-bd33-351a996e6d99",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@af18f",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@5ff95",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@22e2a",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@0c56e",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@059d3",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@f2135",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@f212d",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@fae35",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@2fb74",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@ac837",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@71f4f",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@f56dc",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@04764",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@02551",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@c4689",
+        "4f9ae863-6e2a-4f02-8306-15f22906bbe3@1f586",
+        "20835ba4-6145-4fbc-a58a-051ce700aa3e@f9941",
+        "544e49d6-3f05-4fa8-9a9e-091f98fc2ce8@f9941",
+        "951249e0-9f16-456d-8b85-a6ca954da16b@f9941",
+        "afc47931-f066-46b0-90be-9fe61f213428@f9941",
+        "ffb88a8f-af62-48f4-8f1d-3cb606443a43@f9941",
+        "0b360044-2619-44ae-8a9f-d1f497525765@f9941",
+        "6faa9e21-ba80-4b69-b9f5-ebf8300212ea@f9941",
+        "f8067c05-9118-42f8-8def-63885a395884@f9941",
+        "278e7254-12a8-4701-8040-a850e0560a38@f9941",
+        "b730527c-3233-41c2-aaf7-7cdab58f9749@f9941",
+        "e9183275-96f3-4466-ac08-25af23d91c06",
+        "c0eaf944-1826-49e9-8c2d-8ec4c1466cb7",
+        "443b2559-bb09-40c4-b1a4-4920c89f1d18@f9941",
+        "d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0",
+        "6f01cf7f-81bf-4a7e-bd5d-0afc19696480@b47c0"
+      ],
+      "dependScripts": [
+        "038f6e74-a85d-4cc4-bfa5-76a7d3a00cd4",
+        "4f9b7356-176a-4446-81a8-facab85a4696",
+        "fee4a295-be42-4547-aaf4-5e931fadfae3",
+        "2e54583c-6a5c-4b37-8495-c0c7e71e3450",
+        "b13e8235-48d2-4deb-83c4-6457a5fdcbb5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "103bd7c8-3cef-4d77-8a2a-37e42d862e70": {
+    "url": "db://assets/deepseekchat.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "e2e012c4-7c7c-4c9e-8c2d-896f734c678b": {
+    "url": "db://assets/ModelAnimationController.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b": {
+    "url": "db://assets/ani1ear.glb",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@52935": {
+    "url": "db://assets/ani1ear.glb@52935",
+    "value": {
+      "imageExtName": ".png",
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@71f4f": {
+    "url": "db://assets/ani1ear.glb@71f4f",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@04764": {
+    "url": "db://assets/ani1ear.glb@04764",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@02551": {
+    "url": "db://assets/ani1ear.glb@02551",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@c4689": {
+    "url": "db://assets/ani1ear.glb@c4689",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@f56dc": {
+    "url": "db://assets/ani1ear.glb@f56dc",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@791bf": {
+    "url": "db://assets/ani1ear.glb@791bf",
+    "value": {
+      "imageExtName": ".png",
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@df696": {
+    "url": "db://assets/ani1ear.glb@df696",
+    "value": {
+      "imageExtName": ".png",
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@3effa": {
+    "url": "db://assets/ani1ear.glb@3effa",
+    "value": {
+      "depends": [
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@791bf"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@221a5": {
+    "url": "db://assets/ani1ear.glb@221a5",
+    "value": {
+      "depends": [
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@52935"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@0089c": {
+    "url": "db://assets/ani1ear.glb@0089c",
+    "value": {
+      "depends": [
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@df696"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@af18f": {
+    "url": "db://assets/ani1ear.glb@af18f",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@3effa",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@221a5"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@5ff95": {
+    "url": "db://assets/ani1ear.glb@5ff95",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@22e2a": {
+    "url": "db://assets/ani1ear.glb@22e2a",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@0c56e": {
+    "url": "db://assets/ani1ear.glb@0c56e",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@059d3": {
+    "url": "db://assets/ani1ear.glb@059d3",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@0089c"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@f2135": {
+    "url": "db://assets/ani1ear.glb@f2135",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@f212d": {
+    "url": "db://assets/ani1ear.glb@f212d",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@fae35": {
+    "url": "db://assets/ani1ear.glb@fae35",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@2fb74": {
+    "url": "db://assets/ani1ear.glb@2fb74",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@ac837": {
+    "url": "db://assets/ani1ear.glb@ac837",
+    "value": {
+      "depends": [
+        "c8f66d17-351a-48da-a12c-0212d28575c4"
+      ]
+    },
+    "versionCode": 1
+  },
+  "d83f6298-d958-46b6-bf6b-9ae566e87c2b@13a92": {
+    "url": "db://assets/ani1ear.glb@13a92",
+    "value": {
+      "depends": [
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@af18f",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@5ff95",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@22e2a",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@0c56e",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@059d3",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@f2135",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@f212d",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@fae35",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@2fb74",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@ac837",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@71f4f",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@f56dc",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@04764",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@02551",
+        "d83f6298-d958-46b6-bf6b-9ae566e87c2b@c4689"
+      ]
+    },
+    "versionCode": 1
+  },
+  "038f6e74-a85d-4cc4-bfa5-76a7d3a00cd4": {
+    "url": "db://assets/AutoOneShotButtons.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "35ee32d4-f2c3-4dff-a4d1-157aa23b5bc7": {
+    "url": "db://assets/TTSService.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "385f6dda-0953-4a4b-9fb8-d2d3f4af717d": {
+    "url": "db://assets/GameLogic1.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "18836e63-c0ee-4f70-b036-ff9064a16417": {
+    "url": "db://assets/resources",
+    "value": {},
+    "versionCode": 1
+  },
+  "005156fb-3d1f-4845-9636-1b259662e161": {
+    "url": "db://assets/resources/audio",
+    "value": {},
+    "versionCode": 1
+  },
+  "c0eaf944-1826-49e9-8c2d-8ec4c1466cb7": {
+    "url": "db://assets/resources/audio/meixiaoan.wav",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fee4a295-be42-4547-aaf4-5e931fadfae3": {
+    "url": "db://assets/scripts/chatservice.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "330b9c7c-ecd6-48c6-bc8d-c9494ab70a77": {
+    "url": "db://assets/resources/audio/20250825214732.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "4e35a465-809c-4ff4-adb0-3ddbbe295716": {
+    "url": "db://assets/resources/audio/20250825215754.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "37277e95-6c41-4fab-a039-e28364dfc824": {
+    "url": "db://assets/resources/audio/20250826081504.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "5a179c6c-3cc2-462f-937b-c0223bdbcfc2": {
+    "url": "db://assets/resources/audio/20250826081843.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "8584f5c3-86d3-4283-bfaf-80c6eae3d633": {
+    "url": "db://assets/resources/audio/20250826083218.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "1fbc056e-4db0-4fc7-8953-31ad8ae72bfe": {
+    "url": "db://assets/resources/audio/20250826084918.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "bd63e4c0-57e1-4de7-9463-a42b4a947a11": {
+    "url": "db://assets/resources/audio/20250826085328.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "620f3df2-d152-472b-b3e0-b3aa95a3423f": {
+    "url": "db://assets/resources/audio/20250826085756.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "9f84f9ad-c5df-409e-b885-c22c708bfe2a": {
+    "url": "db://assets/resources/audio/20250826090303.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "add89373-2a81-42d5-9c77-50924a6d07c7": {
+    "url": "db://assets/NewComponent.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "cdcc4ba6-5ae1-4633-87f4-ece11356689b": {
+    "url": "db://assets/PlayButton.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "1d5dad07-25aa-4663-a818-c5407437b9a0": {
+    "url": "db://assets/AudioSourceControl.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "34287d04-4ea4-4dfe-9e7b-c51951574bcb": {
+    "url": "db://assets/resources/audio/20250826122542.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "95c60cec-48fb-4057-b70b-8eef19fba06d": {
+    "url": "db://assets/resources/audio/20250826122758.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "08f9721c-2143-41c0-8201-c879f9a0296c": {
+    "url": "db://assets/resources/audio/20250826123038.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "4d9ed419-3c13-469e-8c30-71a620240274": {
+    "url": "db://assets/resources/audio/20250826123250.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "efc15a43-09b7-490c-9e2c-81e97727eb89": {
+    "url": "db://assets/resources/audio/20250826123411.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "b9cc222b-a5e4-4ab1-bb5c-507ddb8e19b3": {
+    "url": "db://assets/resources/audio/20250826123450.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "2230fdb8-bce0-4774-a3b7-2b753e699971": {
+    "url": "db://assets/resources/audio/20250826123658.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "c1ac308d-a510-46d2-bac8-bfa02bcd2106": {
+    "url": "db://assets/resources/audio/20250826124403.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "81a117c1-e488-49b5-8e10-b8bfa2398ca7": {
+    "url": "db://assets/resources/audio/20250826125630.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "70260be8-ae4d-4023-a7b0-dfa95aa3ba21": {
+    "url": "db://assets/resources/audio/20250826130456.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "4f25d072-5672-46c8-80e3-602445ce9bf8": {
+    "url": "db://assets/resources/audio/20250826131026.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "7813f4b9-4a96-46f1-9565-98e3bef545a5": {
+    "url": "db://assets/resources/audio/20250826131412.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "cbd76fd5-d85a-49cc-b5a8-dd136c1c327e": {
+    "url": "db://assets/resources/audio/20250826131757.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "d640cd42-7718-464a-a815-d00b0af136e0": {
+    "url": "db://assets/resources/audio/20250826132307.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "782ff80d-b0c5-4c58-9856-07c60873b3e4": {
+    "url": "db://assets/resources/audio/20250826135552.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "1437d56a-bd2b-4a13-957c-129fd4b98fde": {
+    "url": "db://assets/resources/audio/20250828143652.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "2e54583c-6a5c-4b37-8495-c0c7e71e3450": {
+    "url": "db://assets/scripts/GameLogic.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "b13e8235-48d2-4deb-83c4-6457a5fdcbb5": {
+    "url": "db://assets/scripts/TTSService.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "dc00c426-874e-4c1c-a4e7-a25f7f55ebd0": {
+    "url": "db://assets/resources/enter_image_blown.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "dc00c426-874e-4c1c-a4e7-a25f7f55ebd0@6c48a": {
+    "url": "db://assets/resources/enter_image_blown.png@6c48a",
+    "value": {
+      "depends": [
+        "dc00c426-874e-4c1c-a4e7-a25f7f55ebd0"
+      ]
+    },
+    "versionCode": 1
+  },
+  "dc00c426-874e-4c1c-a4e7-a25f7f55ebd0@f9941": {
+    "url": "db://assets/resources/enter_image_blown.png@f9941",
+    "value": {
+      "depends": [
+        "dc00c426-874e-4c1c-a4e7-a25f7f55ebd0@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a6959664-2260-4920-b3a7-f4aeee5f535a": {
+    "url": "db://assets/button_send.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a6959664-2260-4920-b3a7-f4aeee5f535a@6c48a": {
+    "url": "db://assets/button_send.png@6c48a",
+    "value": {
+      "depends": [
+        "a6959664-2260-4920-b3a7-f4aeee5f535a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a6959664-2260-4920-b3a7-f4aeee5f535a@f9941": {
+    "url": "db://assets/button_send.png@f9941",
+    "value": {
+      "depends": [
+        "a6959664-2260-4920-b3a7-f4aeee5f535a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fec7f4b6-9a0c-4b84-966c-771aa79788ee": {
+    "url": "db://assets/button_send(1).png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "fec7f4b6-9a0c-4b84-966c-771aa79788ee@6c48a": {
+    "url": "db://assets/button_send(1).png@6c48a",
+    "value": {
+      "depends": [
+        "fec7f4b6-9a0c-4b84-966c-771aa79788ee"
+      ]
+    },
+    "versionCode": 1
+  },
+  "fec7f4b6-9a0c-4b84-966c-771aa79788ee@f9941": {
+    "url": "db://assets/button_send(1).png@f9941",
+    "value": {
+      "depends": [
+        "fec7f4b6-9a0c-4b84-966c-771aa79788ee@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f8067c05-9118-42f8-8def-63885a395884": {
+    "url": "db://assets/button_listen.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f8067c05-9118-42f8-8def-63885a395884@6c48a": {
+    "url": "db://assets/button_listen.png@6c48a",
+    "value": {
+      "depends": [
+        "f8067c05-9118-42f8-8def-63885a395884"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f8067c05-9118-42f8-8def-63885a395884@f9941": {
+    "url": "db://assets/button_listen.png@f9941",
+    "value": {
+      "depends": [
+        "f8067c05-9118-42f8-8def-63885a395884@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a84f026e-e27c-40b6-92e9-b55b29278caf": {
+    "url": "db://assets/resources/audio/等待音频.wav",
+    "value": {},
+    "versionCode": 1
+  },
+  "e9183275-96f3-4466-ac08-25af23d91c06": {
+    "url": "db://assets/resources/audio/waitaudio.wav",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "443b2559-bb09-40c4-b1a4-4920c89f1d18": {
+    "url": "db://assets/resources/BG.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "443b2559-bb09-40c4-b1a4-4920c89f1d18@6c48a": {
+    "url": "db://assets/resources/BG.jpg@6c48a",
+    "value": {
+      "depends": [
+        "443b2559-bb09-40c4-b1a4-4920c89f1d18"
+      ]
+    },
+    "versionCode": 1
+  },
+  "443b2559-bb09-40c4-b1a4-4920c89f1d18@f9941": {
+    "url": "db://assets/resources/BG.jpg@f9941",
+    "value": {
+      "depends": [
+        "443b2559-bb09-40c4-b1a4-4920c89f1d18@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "b4e4c260-bad8-4517-bcfd-0e5cb4296f23": {
+    "url": "db://assets/scripts/TouchProbe.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "6a0f3205-fd08-4957-8336-8e543a472cb4": {
+    "url": "db://assets/scripts",
+    "value": {},
+    "versionCode": 1
+  },
+  "0d784bb2-3326-4d2d-b969-8d592c4e7088": {
+    "url": "db://assets/scripts/AIscripts",
+    "value": {},
+    "versionCode": 1
+  },
+  "affb5da4-34c8-453e-baa1-e51b716ea812": {
+    "url": "db://assets/scripts/AIscripts/HotspotAnimClick.ts",
+    "value": {},
+    "versionCode": 1
+  },
+  "cc18af21-436d-4d56-992f-fc9491d17e11": {
+    "url": "db://assets/resources/UI_res",
+    "value": {},
+    "versionCode": 1
+  },
+  "a4bb2337-aa1a-48b5-8e53-3393cbddba0a": {
+    "url": "db://assets/resources/UI_res/button_send_unusable.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "a4bb2337-aa1a-48b5-8e53-3393cbddba0a@6c48a": {
+    "url": "db://assets/resources/UI_res/button_send_unusable.png@6c48a",
+    "value": {
+      "depends": [
+        "a4bb2337-aa1a-48b5-8e53-3393cbddba0a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "a4bb2337-aa1a-48b5-8e53-3393cbddba0a@f9941": {
+    "url": "db://assets/resources/UI_res/button_send_unusable.png@f9941",
+    "value": {
+      "depends": [
+        "a4bb2337-aa1a-48b5-8e53-3393cbddba0a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "278e7254-12a8-4701-8040-a850e0560a38": {
+    "url": "db://assets/resources/UI_res/enter_image_blown_right.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "278e7254-12a8-4701-8040-a850e0560a38@6c48a": {
+    "url": "db://assets/resources/UI_res/enter_image_blown_right.png@6c48a",
+    "value": {
+      "depends": [
+        "278e7254-12a8-4701-8040-a850e0560a38"
+      ]
+    },
+    "versionCode": 1
+  },
+  "278e7254-12a8-4701-8040-a850e0560a38@f9941": {
+    "url": "db://assets/resources/UI_res/enter_image_blown_right.png@f9941",
+    "value": {
+      "depends": [
+        "278e7254-12a8-4701-8040-a850e0560a38@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f808c834-212a-46d3-8c32-c32a5f763009": {
+    "url": "db://assets/resources/UI_res/buttona_send.jpg",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "f808c834-212a-46d3-8c32-c32a5f763009@6c48a": {
+    "url": "db://assets/resources/UI_res/buttona_send.jpg@6c48a",
+    "value": {
+      "depends": [
+        "f808c834-212a-46d3-8c32-c32a5f763009"
+      ]
+    },
+    "versionCode": 1
+  },
+  "f808c834-212a-46d3-8c32-c32a5f763009@f9941": {
+    "url": "db://assets/resources/UI_res/buttona_send.jpg@f9941",
+    "value": {
+      "depends": [
+        "f808c834-212a-46d3-8c32-c32a5f763009@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7724bd94-5e68-44e2-a3fd-eaddd74f5461": {
+    "url": "db://assets/resources/UI_res/button_send_transparent.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "7724bd94-5e68-44e2-a3fd-eaddd74f5461@6c48a": {
+    "url": "db://assets/resources/UI_res/button_send_transparent.png@6c48a",
+    "value": {
+      "depends": [
+        "7724bd94-5e68-44e2-a3fd-eaddd74f5461"
+      ]
+    },
+    "versionCode": 1
+  },
+  "7724bd94-5e68-44e2-a3fd-eaddd74f5461@f9941": {
+    "url": "db://assets/resources/UI_res/button_send_transparent.png@f9941",
+    "value": {
+      "depends": [
+        "7724bd94-5e68-44e2-a3fd-eaddd74f5461@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0b360044-2619-44ae-8a9f-d1f497525765": {
+    "url": "db://assets/resources/UI_res/tranbutton.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0b360044-2619-44ae-8a9f-d1f497525765@6c48a": {
+    "url": "db://assets/resources/UI_res/tranbutton.png@6c48a",
+    "value": {
+      "depends": [
+        "0b360044-2619-44ae-8a9f-d1f497525765"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0b360044-2619-44ae-8a9f-d1f497525765@f9941": {
+    "url": "db://assets/resources/UI_res/tranbutton.png@f9941",
+    "value": {
+      "depends": [
+        "0b360044-2619-44ae-8a9f-d1f497525765@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6faa9e21-ba80-4b69-b9f5-ebf8300212ea": {
+    "url": "db://assets/resources/UI_res/tranbutton_unusable.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "6faa9e21-ba80-4b69-b9f5-ebf8300212ea@6c48a": {
+    "url": "db://assets/resources/UI_res/tranbutton_unusable.png@6c48a",
+    "value": {
+      "depends": [
+        "6faa9e21-ba80-4b69-b9f5-ebf8300212ea"
+      ]
+    },
+    "versionCode": 1
+  },
+  "6faa9e21-ba80-4b69-b9f5-ebf8300212ea@f9941": {
+    "url": "db://assets/resources/UI_res/tranbutton_unusable.png@f9941",
+    "value": {
+      "depends": [
+        "6faa9e21-ba80-4b69-b9f5-ebf8300212ea@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0227defa-3349-45a6-a4d0-cda11e3ea356": {
+    "url": "db://assets/Loading.scene",
+    "value": {
+      "depends": [
+        "0227defa-3349-45a6-a4d0-cda11e3ea356",
+        "0732b29a-d743-449d-aae6-331e8bcda30a@f9941",
+        "443b2559-bb09-40c4-b1a4-4920c89f1d18@f9941",
+        "d032ac98-05e1-4090-88bb-eb640dcb5fc1@b47c0",
+        "6f01cf7f-81bf-4a7e-bd5d-0afc19696480@b47c0"
+      ],
+      "dependScripts": []
+    },
+    "versionCode": 1
+  },
+  "0732b29a-d743-449d-aae6-331e8bcda30a": {
+    "url": "db://assets/resources/UI_res/headimage.png",
+    "value": {
+      "depends": []
+    },
+    "versionCode": 1
+  },
+  "0732b29a-d743-449d-aae6-331e8bcda30a@6c48a": {
+    "url": "db://assets/resources/UI_res/headimage.png@6c48a",
+    "value": {
+      "depends": [
+        "0732b29a-d743-449d-aae6-331e8bcda30a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "0732b29a-d743-449d-aae6-331e8bcda30a@f9941": {
+    "url": "db://assets/resources/UI_res/headimage.png@f9941",
+    "value": {
+      "depends": [
+        "0732b29a-d743-449d-aae6-331e8bcda30a@6c48a"
+      ]
+    },
+    "versionCode": 1
+  },
+  "4f9b7356-176a-4446-81a8-facab85a4696": {
+    "url": "db://assets/scripts/AIscripts/OneShotAnimButton.ts",
+    "value": {},
+    "versionCode": 1
+  }
+}

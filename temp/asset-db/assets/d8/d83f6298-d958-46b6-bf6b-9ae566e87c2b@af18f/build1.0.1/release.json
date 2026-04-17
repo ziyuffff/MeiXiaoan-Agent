@@ -1,0 +1,96 @@
+[
+    1,
+    [
+        "d8P2KY2VhGtr9rmuVm6Hwr@3effa",
+        "d8P2KY2VhGtr9rmuVm6Hwr@221a5",
+        "c89m0XNRpI2qEsAhLShXXE"
+    ],
+    [
+        "mainTexture",
+        "pbrMap",
+        "_effectAsset"
+    ],
+    [
+        [
+            "cc.Material",
+            [
+                "_name",
+                "_states",
+                "_defines",
+                "_props"
+            ],
+            0,
+            12
+        ]
+    ],
+    [
+        [
+            0,
+            0,
+            1,
+            2,
+            3,
+            4
+        ]
+    ],
+    [
+        [
+            0,
+            "鹿角",
+            [
+                {
+                    "rasterizerState": {
+                        "cullMode": 0
+                    },
+                    "blendState": {
+                        "targets": [
+                            {}
+                        ]
+                    },
+                    "depthStencilState": {}
+                }
+            ],
+            [
+                {
+                    "USE_ALBEDO_MAP": true,
+                    "USE_PBR_MAP": true
+                }
+            ],
+            [
+                [
+                    [
+                        {
+                            "metallic": 1,
+                            "roughness": 1,
+                            "occlusion": 0
+                        },
+                        "mainTexture",
+                        6,
+                        0,
+                        "pbrMap",
+                        6,
+                        1
+                    ]
+                ],
+                11
+            ]
+        ]
+    ],
+    0,
+    0,
+    [
+        0,
+        0,
+        0
+    ],
+    [
+        0,
+        1,
+        2
+    ],
+    [
+        0,
+        1,
+        2
+    ]
+]

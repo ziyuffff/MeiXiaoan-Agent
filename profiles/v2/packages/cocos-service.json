@@ -1,0 +1,26 @@
+{
+  "__version__": "3.0.9",
+  "builder": {
+    "taskOptionsMap": {
+      "1757674165628": {
+        "configID": "f7c710",
+        "services": []
+      }
+    },
+    "__version__": "1.3.9",
+    "options": {
+      "web-desktop": {
+        "configID": "f7c710",
+        "services": []
+      },
+      "wechatgame": {
+        "configID": "f7c710",
+        "services": []
+      }
+    }
+  },
+  "builder-options": {
+    "configID": "f7c710",
+    "services": []
+  }
+}

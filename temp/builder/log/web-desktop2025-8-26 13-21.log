@@ -1,0 +1,660 @@
+2025-9-12 18:44:18 - debug: =================================== build -> run Task (web-desktop) Start ================================
+2025-9-12 18:44:18 - debug: Start build task, options:{"nextStages":["run"],"name":"dragon","server":"","engineModulesConfigKey":"defaultConfig","platform":"web-desktop","buildPath":"project://build","debug":false,"buildMode":"normal","mangleProperties":false,"md5Cache":false,"skipCompressTexture":false,"sourceMaps":false,"overwriteProjectSettings":{"includeModules":{"gfx-webgl2":"on","physics":"inherit-project-setting","physics-2d":"inherit-project-setting"},"macroConfig":{"cleanupImageCache":"inherit-project-setting"}},"nativeCodeBundleMode":"both","polyfills":{"asyncFunctions":true},"experimentalEraseModules":false,"startSceneAssetBundle":false,"bundleConfigs":[],"inlineEnum":true,"useBuiltinServer":false,"md5CacheOptions":{"excludes":[],"includes":[],"replaceOnly":[],"handleTemplateMd5Link":true},"mainBundleIsRemote":false,"mainBundleCompressionType":"merge_dep","useSplashScreen":true,"bundleCommonChunk":false,"packAutoAtlas":true,"startScene":"7b06393d-1e0f-4aa6-bd33-351a996e6d99","outputName":"web-desktop","taskName":"web-desktop","scenes":[{"url":"db://assets/scene.scene","uuid":"7b06393d-1e0f-4aa6-bd33-351a996e6d99"},{"url":"db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/scene.scene","uuid":"87a98c7b-6402-4391-9397-19ad7d0dd3c1"}],"wasmCompressionMode":false,"packages":{"adsense-h5g-plugin":{"enableAdsense":false,"enableTestAd":false,"__version__":"1.0.1","AFPHostPropertyCode":"ca-host-pub-5396158963872751","AFPHostDomain":"douyougame.com","otherAFPHostPropertyCode":"","otherAFPDomain":""},"web-desktop":{"useWebGPU":false,"resolution":{"designWidth":1280,"designHeight":960},"__version__":"1.0.1"}},"__version__":"1.3.9","logDest":"project://temp/builder/log/web-desktop2025-8-26 13-21.log","buildStageGroup":{"build":["run"]}}
+2025-9-12 18:44:18 - debug: Build with Cocos Creator 3.8.6
+2025-9-12 18:44:18 - debug: cocos-service:(onBeforeBuild) start..., progress: 0%
+2025-9-12 18:44:18 - debug: // ---- build task cocos-service：onBeforeBuild ----
+2025-9-12 18:44:18 - debug: // ---- build task cocos-service：onBeforeBuild ---- (21ms)
+2025-9-12 18:44:18 - debug: cocos-service:(onBeforeBuild) in 21 ms ✓, progress: 1%
+2025-9-12 18:44:18 - debug: scene:(onBeforeBuild) start..., progress: 1%
+2025-9-12 18:44:18 - debug: // ---- build task scene：onBeforeBuild ----
+2025-9-12 18:44:18 - debug: // ---- build task scene：onBeforeBuild ---- (20ms)
+2025-9-12 18:44:18 - debug: scene:(onBeforeBuild) in 20 ms ✓, progress: 2%
+2025-9-12 18:44:18 - debug: Start lock asset db..., progress: 2%
+2025-9-12 18:44:18 - log: Asset DB is paused with build!
+2025-9-12 18:44:18 - debug: Query all assets info in project
+2025-9-12 18:44:19 - debug: init custom config: keepNodeUuid: false, useCache: true
+2025-9-12 18:44:19 - debug: web-desktop:(onAfterInit) start..., progress: 2%
+2025-9-12 18:44:19 - debug: // ---- build task web-desktop：onAfterInit ----
+2025-9-12 18:44:19 - debug: // ---- build task web-desktop：onAfterInit ---- (14ms)
+2025-9-12 18:44:19 - debug: web-desktop:(onAfterInit) in 14 ms ✓, progress: 3%
+2025-9-12 18:44:19 - debug: cocos-service:(onAfterInit) start..., progress: 3%
+2025-9-12 18:44:19 - debug: // ---- build task cocos-service：onAfterInit ----
+2025-9-12 18:44:19 - debug: // ---- build task cocos-service：onAfterInit ---- (24ms)
+2025-9-12 18:44:19 - debug: cocos-service:(onAfterInit) in 24 ms ✓, progress: 4%
+2025-9-12 18:44:19 - debug: Skip compress image, progress: 0%
+2025-9-12 18:44:19 - debug: adsense-h5g-plugin:(onBeforeBundleInit) start..., progress: 4%
+2025-9-12 18:44:19 - debug: adsense-h5g-plugin:(onBeforeBundleInit) start..., progress: 0%
+2025-9-12 18:44:19 - debug: // ---- build task adsense-h5g-plugin：onBeforeBundleInit ----
+2025-9-12 18:44:19 - debug: [adsense-h5g-plugin] remove script success
+2025-9-12 18:44:19 - debug: // ---- build task adsense-h5g-plugin：onBeforeBundleInit ---- (29ms)
+2025-9-12 18:44:19 - debug: adsense-h5g-plugin:(onBeforeBundleInit) in 29 ms ✓, progress: 4%
+2025-9-12 18:44:19 - debug: adsense-h5g-plugin:(onBeforeBundleInit) in 29 ms ✓, progress: 7%
+2025-9-12 18:44:19 - debug: Init all bundles start..., progress: 4%
+2025-9-12 18:44:19 - debug: Init all bundles start..., progress: 7%
+2025-9-12 18:44:19 - debug: Num of bundles: 3..., progress: 4%
+2025-9-12 18:44:19 - debug: Num of bundles: 3..., progress: 7%
+2025-9-12 18:44:19 - debug: web-desktop:(onAfterBundleInit) start..., progress: 4%
+2025-9-12 18:44:19 - debug: web-desktop:(onAfterBundleInit) start..., progress: 7%
+2025-9-12 18:44:19 - debug: // ---- build task web-desktop：onAfterBundleInit ----
+2025-9-12 18:44:19 - debug: // ---- build task web-desktop：onAfterBundleInit ---- (36ms)
+2025-9-12 18:44:19 - debug: web-desktop:(onAfterBundleInit) in 36 ms ✓, progress: 4%
+2025-9-12 18:44:19 - debug: web-desktop:(onAfterBundleInit) in 36 ms ✓, progress: 13%
+2025-9-12 18:44:19 - debug: 查询 Asset Bundle start, progress: 4%
+2025-9-12 18:44:19 - debug: // ---- build task 查询 Asset Bundle ----
+2025-9-12 18:44:19 - debug: Init bundle root assets start..., progress: 4%
+2025-9-12 18:44:19 - debug: Init bundle root assets start..., progress: 13%
+2025-9-12 18:44:19 - debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,511d2633-09a7-4bdd-ac42-f778032124b3,5d45aa00-e064-4938-b314-4265f0c2258c,9361fd90-ba52-4f84-aa93-6e878fd576ca,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,d1346436-ac96-4271-b863-1f4fdead95b0,971bdb23-3ff6-43eb-b422-1c30165a3663,17debcc3-0a6b-4b8a-b00b-dc58b885581e,711ebe11-f673-4cd9-9a83-63c60ba54c5b,c0143906-9aed-447e-9436-2ae8512d1b6e,14da1725-c4c2-42b4-ab08-ee0aeb6898b3,081cab31-dccd-428e-8652-f2404cc81c47,78e0584a-4343-4727-8f37-e14e65c2a2db,ba21476f-2866-4f81-9c4d-6e359316e448,871c3b6c-7379-419d-bda3-794b239ab90d,1d08ef62-a503-4ce2-8b9a-46c90873f7d3,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-9-12 18:44:19 - debug:   Number of all scenes: 3
+2025-9-12 18:44:19 - debug:   Number of all scripts: 12
+2025-9-12 18:44:19 - debug:   Number of other assets: 405
+2025-9-12 18:44:19 - debug: Init bundle root assets success..., progress: 4%
+2025-9-12 18:44:19 - debug: Init bundle root assets success..., progress: 13%
+2025-9-12 18:44:19 - debug: reload all scripts.
+2025-9-12 18:44:19 - log: creating executor ...
+2025-9-12 18:44:19 - debug: [[Executor]] reload before lock
+2025-9-12 18:44:19 - debug: Set detail map pack:///resolution-detail-map.json: {  "./chunks/2d/2d9aaf22162ebeb2966554fb91bfa46447310270.js": {    "__unresolved_1": {      "error": "Error: 以 file:///D:/project_meian/dragon_last/dragon/assets/scripts/GameLogic.ts 为起点找不到模块 \"./TTSService\"",      "messages": [        {          "level": "warn",          "text": "你是否遗漏了扩展名？请注意你不能在模块说明符中省略扩展名。"        }      ]    }  }}
+2025-9-12 18:44:19 - groupCollapsed: Invalidate all modules
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\93\93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\93\93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js is not in module cache!
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/base" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl2" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-empty" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgpu" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/3d" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/animation" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/skeletal-animation" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/2d" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/sorting" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/rich-text" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/mask" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/graphics" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui-skew" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/affine-transform" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle-2d" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-framework" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-cannon" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-physx" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-ammo" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-builtin" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-framework" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-jsb" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-builtin" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-wasm" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/intersection-2d" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/primitive" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/profiler" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/geometry-renderer" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/audio" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/video" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/xr" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/light-probe" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/terrain" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/webview" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tween" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tiled-map" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/vendor-google" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/spine" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/dragon-bones" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline-post-process" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/legacy-pipeline" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/base" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgl2" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-empty" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/gfx-webgpu" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/3d" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/animation" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/skeletal-animation" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/2d" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/sorting" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/rich-text" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/mask" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/graphics" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui-skew" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/ui" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/affine-transform" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/particle-2d" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-framework" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-cannon" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-physx" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-ammo" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-builtin" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-framework" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-jsb" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-builtin" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/physics-2d-box2d-wasm" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/intersection-2d" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/primitive" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/profiler" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/geometry-renderer" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/audio" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/video" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/xr" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/light-probe" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/terrain" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/webview" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tween" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/tiled-map" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/vendor-google" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/spine" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/dragon-bones" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/custom-pipeline-post-process" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/cc-fu/legacy-pipeline" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js" loaded.
+2025-9-12 18:44:19 - debug: Invalidating 'pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js'
+2025-9-12 18:44:19 - groupEnd: Invalidate all modules
+2025-9-12 18:44:19 - groupCollapsed: Imports all modules
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js" loaded.
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\6d\6d8fd2b0177941b032ddc0733af48a561fb60657.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\6d\6d8fd2b0177941b032ddc0733af48a561fb60657.js is not in module cache!
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js" loaded.
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\d2\d208b01558c13077e4a9c9f1302dfbf2b2122e40.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\d2\d208b01558c13077e4a9c9f1302dfbf2b2122e40.js is not in module cache!
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\6a\6a5019a719a9014c047e67aa1cf34453ab8392ce.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\6a\6a5019a719a9014c047e67aa1cf34453ab8392ce.js is not in module cache!
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\36\36278e5c964e5e2f737bca1654894a5a7b2a7063.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\36\36278e5c964e5e2f737bca1654894a5a7b2a7063.js is not in module cache!
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\98\9846cefb9cb6e16313f2e5e80bbb689314385757.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\98\9846cefb9cb6e16313f2e5e80bbb689314385757.js is not in module cache!
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\b3\b37de22ab9dff6e9f979ab9e517f60b5b4ae4ba5.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\b3\b37de22ab9dff6e9f979ab9e517f60b5b4ae4ba5.js is not in module cache!
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\38\383c24386be9d9de15fc0c17a8951753b54d596a.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\38\383c24386be9d9de15fc0c17a8951753b54d596a.js is not in module cache!
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/6a/6a5019a719a9014c047e67aa1cf34453ab8392ce.js" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/engine-export-to-editor/cc/editor/populate-internal-constants" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/38/383c24386be9d9de15fc0c17a8951753b54d596a.js" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "cce:/internal/x/engine-export-to-editor/cc/editor/populate-internal-constants" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Register BuiltinPipelineSettings
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/36/36278e5c964e5e2f737bca1654894a5a7b2a7063.js" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/98/9846cefb9cb6e16313f2e5e80bbb689314385757.js" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Register BuiltinPipelinePassBuilder
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/b3/b37de22ab9dff6e9f979ab9e517f60b5b4ae4ba5.js" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Register BuiltinDepthOfFieldPass
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/d2/d208b01558c13077e4a9c9f1302dfbf2b2122e40.js" loaded.
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\49\49c387c7d23ec5c771c1bd713cdd20f77551061d.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\49\49c387c7d23ec5c771c1bd713cdd20f77551061d.js is not in module cache!
+2025-9-12 18:44:19 - debug: [[Executor]] Register DebugViewRuntimeControl
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/49/49c387c7d23ec5c771c1bd713cdd20f77551061d.js" loaded.
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\a6\a61229e43c0bb68a04651a30c31867c8ef218a1d.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\a6\a61229e43c0bb68a04651a30c31867c8ef218a1d.js is not in module cache!
+2025-9-12 18:44:19 - debug: [[Executor]] Register AnimationButton
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/a6/a61229e43c0bb68a04651a30c31867c8ef218a1d.js" loaded.
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\64\648e6b00d32266f6d4a85f11eea6080ff93cad20.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\64\648e6b00d32266f6d4a85f11eea6080ff93cad20.js is not in module cache!
+2025-9-12 18:44:19 - debug: [[Executor]] Register HotspotSpec
+2025-9-12 18:44:19 - debug: [[Executor]] Register HotspotAnimClick
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/64/648e6b00d32266f6d4a85f11eea6080ff93cad20.js" loaded.
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\2d\2d9aaf22162ebeb2966554fb91bfa46447310270.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\2d\2d9aaf22162ebeb2966554fb91bfa46447310270.js is not in module cache!
+2025-9-12 18:44:19 - warn: 你是否遗漏了扩展名？请注意你不能在模块说明符中省略扩展名。
+2025-9-12 18:44:19 - warn: Error: Error: 以 file:///D:/project_meian/dragon_last/dragon/assets/scripts/GameLogic.ts 为起点找不到模块 "./TTSService"    at rejector (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:759:15)    at ExecutorSystem.resolve [as _detailResolve] (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:777:13)    at ExecutorSystem._resolve (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\editor-systemjs\index.ts:137:14)    at SystemJS.resolve (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\editor-systemjs\index.ts:36:23)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:355:37    at Array.map (<anonymous>)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:353:41    at file:///D:/project_meian/dragon_last/dragon/temp/programming/packer-driver/targets/editor/chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js:13:13    at Object.execute (file:///D:/project_meian/dragon_last/dragon/temp/programming/packer-driver/targets/editor/chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js:8:7)    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:2453    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1191    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1588)    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1359)    at loadScript (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1706)    at BundleManager.loadScript (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\bundle\index.ccc:1:2774)    at BundleManager.initAsset (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\bundle\index.ccc:1:4139)    at BuildTask.handle (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\tasks\data-task\asset.ccc:1:43)    at BuildTask.runBuildTask (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:13223)    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3913)    at build (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4259)    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+2025-9-12 18:44:19 - log: pack:///chunks/2d/2d9aaf22162ebeb2966554fb91bfa46447310270.jsError: Error: 以 file:///D:/project_meian/dragon_last/dragon/assets/scripts/GameLogic.ts 为起点找不到模块 "./TTSService"    at rejector (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:759:15)    at ExecutorSystem.resolve [as _detailResolve] (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:777:13)    at ExecutorSystem._resolve (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\editor-systemjs\index.ts:137:14)    at SystemJS.resolve (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\editor-systemjs\index.ts:36:23)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:355:37    at Array.map (<anonymous>)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:353:41    at file:///D:/project_meian/dragon_last/dragon/temp/programming/packer-driver/targets/editor/chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js:13:13    at Object.execute (file:///D:/project_meian/dragon_last/dragon/temp/programming/packer-driver/targets/editor/chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js:8:7)    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:2453    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1191    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1588)    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1359)    at loadScript (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1706)    at BundleManager.loadScript (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\bundle\index.ccc:1:2774)    at BundleManager.initAsset (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\bundle\index.ccc:1:4139)    at BuildTask.handle (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\tasks\data-task\asset.ccc:1:43)    at BuildTask.runBuildTask (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:13223)    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3913)    at build (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4259)    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)false
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\be\be05e6d5fc51b95f823715894d64f7bb641355fa.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\be\be05e6d5fc51b95f823715894d64f7bb641355fa.js is not in module cache!
+2025-9-12 18:44:19 - debug: [[Executor]] Register TTSService
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/be/be05e6d5fc51b95f823715894d64f7bb641355fa.js" loaded.
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\96\96d0cc5035c3fe985247dd5b42b1cd998c7fbc3d.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\96\96d0cc5035c3fe985247dd5b42b1cd998c7fbc3d.js is not in module cache!
+2025-9-12 18:44:19 - debug: [[Executor]] Register TouchProbe
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/96/96d0cc5035c3fe985247dd5b42b1cd998c7fbc3d.js" loaded.
+2025-9-12 18:44:19 - debug: D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\94\9484d016a975e43c9bae43a52f9dd1dd7e30560b.js resolved to D:\project_meian\dragon_last\dragon\temp\programming\packer-driver\targets\editor\chunks\94\9484d016a975e43c9bae43a52f9dd1dd7e30560b.js is not in module cache!
+2025-9-12 18:44:19 - debug: [[Executor]] Register ChatService
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/94/9484d016a975e43c9bae43a52f9dd1dd7e30560b.js" loaded.
+2025-9-12 18:44:19 - debug: [[Executor]] Module "pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js" loaded.
+2025-9-12 18:44:19 - groupEnd: Imports all modules
+2025-9-12 18:44:19 - debug: [[Executor]] after unlock
+2025-9-12 18:44:19 - debug: Incremental keys: regeneratorRuntime
+2025-9-12 18:44:19 - debug: Init bundle share assets start..., progress: 4%
+2025-9-12 18:44:19 - debug: Init bundle share assets start..., progress: 13%
+2025-9-12 18:44:19 - warn: Missing class: 2e545g8alxLN4SVwMfnHjRQ
+2025-9-12 18:44:19 - error: Script "2e545g8alxLN4SVwMfnHjRQ" attached to "chatbox" in scene "scene" is missing or invalid. Detailed information:Node path: "Canvas/chatbox"Asset url: "db://assets/scene"Script file: "D:\project_meian\dragon_last\dragon\assets\GameLogic.ts"Script deleted time: "2025/9/12 10:39:06"Script UUID: "2e54583c-6a5c-4b37-8495-c0c7e71e3450"Class ID: "2e545g8alxLN4SVwMfnHjRQ"
+2025-9-12 18:44:19 - debug: Init bundle share assets success..., progress: 4%
+2025-9-12 18:44:19 - debug: Init bundle share assets success..., progress: 13%
+2025-9-12 18:44:19 - debug: handle json group in bundle internal
+2025-9-12 18:44:19 - debug: handle json group in bundle internal success
+2025-9-12 18:44:19 - debug: handle json group in bundle resources
+2025-9-12 18:44:19 - debug: handle json group in bundle main
+2025-9-12 18:44:19 - debug: init image compress task 0 in bundle internal
+2025-9-12 18:44:19 - debug: handle json group in bundle resources success
+2025-9-12 18:44:19 - debug: init image compress task 0 in bundle resources
+2025-9-12 18:44:19 - debug: handle json group in bundle main success
+2025-9-12 18:44:19 - debug: init image compress task 0 in bundle main
+2025-9-12 18:44:19 - debug: // ---- build task 查询 Asset Bundle ---- (272ms)
+2025-9-12 18:44:19 - log: run build task 查询 Asset Bundle success in 272 ms√, progress: 6%
+2025-9-12 18:44:19 - debug: [Build Memory track]: 查询 Asset Bundle start:199.77MB, end 231.32MB, increase: 31.55MB
+2025-9-12 18:44:19 - debug: 查询 Asset Bundle start, progress: 6%
+2025-9-12 18:44:19 - debug: // ---- build task 查询 Asset Bundle ----
+2025-9-12 18:44:19 - debug: // ---- build task 查询 Asset Bundle ---- (28ms)
+2025-9-12 18:44:19 - log: run build task 查询 Asset Bundle success in 28 ms√, progress: 9%
+2025-9-12 18:44:19 - debug: [Build Memory track]: 查询 Asset Bundle start:231.36MB, end 231.49MB, increase: 135.98KB
+2025-9-12 18:44:19 - debug: 打包脚本 start, progress: 9%
+2025-9-12 18:44:19 - debug: // ---- build task 打包脚本 ----
+2025-9-12 18:44:19 - log: Run build task(build-script) in child, see: chrome://inspect/#devices
+2025-9-12 18:44:19 - log: [build-script]enter sub process 5296, C:\ProgramData\cocos\editors\Creator\3.8.6\CocosCreator.exe,C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\static\sub-process-index
+2025-9-12 18:44:23 - debug: excute-script over with build-script 3552ms
+2025-9-12 18:44:23 - debug: Generate systemJs..., progress: 9%
+2025-9-12 18:44:23 - log: Run build task(build-script) in child, see: chrome://inspect/#devices
+2025-9-12 18:44:25 - debug: excute-script over with build-script 2591ms
+2025-9-12 18:44:25 - debug: 构建项目脚本 start..., progress: 9%
+2025-9-12 18:44:25 - debug: Build script in bundle start, progress: 9%
+2025-9-12 18:44:25 - debug: Build script in bundle start, progress: 13%
+2025-9-12 18:44:25 - log: Run build task(build-script) in child, see: chrome://inspect/#devices
+2025-9-12 18:44:27 - debug: excute-script over with build-script 2054ms
+2025-9-12 18:44:27 - debug: Copy externalScripts success!
+2025-9-12 18:44:27 - debug: Build script in bundle success, progress: 9%
+2025-9-12 18:44:27 - debug: Build script in bundle success, progress: 13%
+2025-9-12 18:44:27 - debug: 构建项目脚本 in (2131 ms) √, progress: 9%
+2025-9-12 18:44:27 - debug: 构建引擎脚本 start..., progress: 9%
+2025-9-12 18:44:27 - debug: mangleProperties is enabled, found engine-mangle-config.json, use it
+2025-9-12 18:44:27 - debug: Engine cache (C:\Users\lenovo\AppData\Local\Temp\CocosCreator\3.8.6\builder\engine\42ad0d885e07b754054dd8d44ff6579b) does not exist.
+2025-9-12 18:44:27 - debug: mangleProperties is disabled, platform: HTML5
+2025-9-12 18:44:27 - debug: Cache is invalid, start build engine with options: {  "incremental": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\CocosCreator\\3.8.6\\builder\\engine\\42ad0d885e07b754054dd8d44ff6579b.watch-files.json",  "engine": "C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine",  "out": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\CocosCreator\\3.8.6\\builder\\engine\\42ad0d885e07b754054dd8d44ff6579b",  "moduleFormat": "system",  "compress": true,  "nativeCodeBundleMode": "both",  "assetURLFormat": "runtime-resolved",  "sourceMap": false,  "loose": true,  "features": [    "2d",    "3d",    "affine-transform",    "animation",    "audio",    "base",    "custom-pipeline",    "dragon-bones",    "gfx-webgl",    "graphics",    "intersection-2d",    "light-probe",    "marionette",    "mask",    "particle",    "particle-2d",    "physics-2d-box2d",    "physics-ammo",    "primitive",    "profiler",    "rich-text",    "skeletal-animation",    "spine-3.8",    "terrain",    "tiled-map",    "tween",    "ui",    "ui-skew",    "video",    "websocket",    "webview",    "gfx-webgl2",    "custom-pipeline-builtin-scripts"  ],  "platform": "HTML5",  "flags": {    "DEBUG": false,    "LOAD_BULLET_MANUALLY": false,    "LOAD_SPINE_MANUALLY": false,    "WEBGPU": false  },  "mode": "BUILD",  "metaFile": "C:\\Users\\lenovo\\AppData\\Local\\Temp\\CocosCreator\\3.8.6\\builder\\engine\\42ad0d885e07b754054dd8d44ff6579b.meta\\meta.json",  "wasmCompressionMode": false,  "inlineEnum": true,  "mangleProperties": false,  "mangleConfigJsonMtime": 0}
+2025-9-12 18:44:27 - debug: md5String: debug=false,sourceMaps=false,includeModules=["2d","3d","affine-transform","animation","audio","base","custom-pipeline","dragon-bones","gfx-webgl","graphics","intersection-2d","light-probe","marionette","mask","particle","particle-2d","physics-2d-box2d","physics-ammo","primitive","profiler","rich-text","skeletal-animation","spine-3.8","terrain","tiled-map","tween","ui","ui-skew","video","websocket","webview","gfx-webgl2","custom-pipeline-builtin-scripts"],engineVersion="3.8.6",platform="HTML5",split=undefined,nativeCodeBundleMode="both",targets=undefined,entry="C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine",noDeprecatedFeatures=undefined,loose=true,assetURLFormat="runtime-resolved",flags={"DEBUG":false,"LOAD_BULLET_MANUALLY":false,"LOAD_SPINE_MANUALLY":false,"WEBGPU":false},preserveType=undefined,wasmCompressionMode=false,enableNamedRegisterForSystemJSModuleFormat=undefined,mangleProperties=false,inlineEnum=true,
+2025-9-12 18:44:27 - log: Run build task(build-engine) in child, see: chrome://inspect/#devices
+2025-9-12 18:44:28 - log: [build-engine]enter sub process 33408, C:\ProgramData\cocos\editors\Creator\3.8.6\CocosCreator.exe,C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\static\sub-process-index
+2025-9-12 18:44:29 - log: [build-engine]start build engine with options: {"engine":"C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine","out":"C:\\Users\\lenovo\\AppData\\Local\\Temp\\CocosCreator\\3.8.6\\builder\\engine\\42ad0d885e07b754054dd8d44ff6579b","platform":"HTML5","moduleFormat":"system","compress":true,"split":false,"nativeCodeBundleMode":"both","assetURLFormat":"runtime-resolved","noDeprecatedFeatures":false,"sourceMap":false,"features":["2d","3d","affine-transform","animation","audio","base","custom-pipeline","dragon-bones","gfx-webgl","graphics","intersection-2d","light-probe","marionette","mask","particle","particle-2d","physics-2d-box2d","physics-ammo","primitive","profiler","rich-text","skeletal-animation","spine-3.8","terrain","tiled-map","tween","ui","ui-skew","video","websocket","webview","gfx-webgl2","custom-pipeline-builtin-scripts"],"loose":true,"mode":"BUILD","flags":{"DEBUG":false,"LOAD_BULLET_MANUALLY":false,"LOAD_SPINE_MANUALLY":false,"WEBGPU":false},"metaFile":"C:\\Users\\lenovo\\AppData\\Local\\Temp\\CocosCreator\\3.8.6\\builder\\engine\\42ad0d885e07b754054dd8d44ff6579b.meta\\meta.json","mangleProperties":false,"inlineEnum":true,"incremental":"C:\\Users\\lenovo\\AppData\\Local\\Temp\\CocosCreator\\3.8.6\\builder\\engine\\42ad0d885e07b754054dd8d44ff6579b.watch-files.json","wasmCompressionMode":false,"mangleConfigJsonMtime":0}
+2025-9-12 18:44:29 - log: [build-engine]Module source "internal-constants":function tryDefineGlobal (name, value) {    const _global = typeof window === 'undefined' ? global : window;    if (typeof _global[name] === 'undefined') {        return (_global[name] = value);    } else {        // eslint-disable-next-line @typescript-eslint/no-unsafe-return        return _global[name];    }}export const HTML5 = true;export const NATIVE = false;export const ANDROID = false;export const IOS = false;export const MAC = false;export const WINDOWS = false;export const LINUX = false;export const OHOS = false;export const OPEN_HARMONY = false;export const WECHAT = false;tryDefineGlobal('CC_WECHAT', false);export const WECHAT_MINI_PROGRAM = false;export const XIAOMI = false;tryDefineGlobal('CC_XIAOMI', false);export const ALIPAY = false;tryDefineGlobal('CC_ALIPAY', false);export const TAOBAO = false;export const TAOBAO_MINIGAME = false;export const BYTEDANCE = false;tryDefineGlobal('CC_BYTEDANCE', false);export const OPPO = false;tryDefineGlobal('CC_OPPO', false);export const VIVO = false;tryDefineGlobal('CC_VIVO', false);export const HUAWEI = false;tryDefineGlobal('CC_HUAWEI', false);export const MIGU = false;tryDefineGlobal('CC_MIGU', false);export const HONOR = false;tryDefineGlobal('CC_HONOR', false);export const COCOS_RUNTIME = false;tryDefineGlobal('CC_COCOS_RUNTIME', false);export const EDITOR = false;tryDefineGlobal('CC_EDITOR', false);export const EDITOR_NOT_IN_PREVIEW = false;export const PREVIEW = false;tryDefineGlobal('CC_PREVIEW', false);export const BUILD = true;tryDefineGlobal('CC_BUILD', true);export const TEST = false;tryDefineGlobal('CC_TEST', false);export const DEBUG = false;tryDefineGlobal('CC_DEBUG', false);export const SERVER_MODE = false;export const DEV = false;tryDefineGlobal('CC_DEV', false);export const MINIGAME = false;tryDefineGlobal('CC_MINIGAME', false);export const RUNTIME_BASED = false;tryDefineGlobal('CC_RUNTIME_BASED', false);export const SUPPORT_JIT = true;tryDefineGlobal('CC_SUPPORT_JIT', true);export const JSB = false;tryDefineGlobal('CC_JSB', false);export const NOT_PACK_PHYSX_LIBS = false;export const NET_MODE = 0;export const WEBGPU = false;export const NATIVE_CODE_BUNDLE_MODE = 2;export const WASM_SUBPACKAGE = false;export const CULL_MESHOPT = true;export const LOAD_SPINE_MANUALLY = false;export const LOAD_BOX2D_MANUALLY = false;export const LOAD_BULLET_MANUALLY = false;export const LOAD_PHYSX_MANUALLY = false;export const USE_3D = true;export const USE_UI_SKEW = true;export const USE_XR = false;
+2025-9-12 18:44:29 - log: [build-engine]Module source "cc":export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\2d.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\sorting.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\3d.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\affine-transform.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\animation.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\audio.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\base.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\custom-pipeline.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\dragon-bones.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\gfx-webgl.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\graphics.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\intersection-2d.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\light-probe.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\mask.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\particle.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\particle-2d.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\physics-2d-box2d.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\physics-2d-framework.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\physics-ammo.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\physics-framework.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\primitive.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\profiler.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\rich-text.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\skeletal-animation.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\spine.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\terrain.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\tiled-map.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\tween.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\ui.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\ui-skew.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\video.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\webview.ts';export * from 'C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine\\exports\\gfx-webgl2.ts';
+2025-9-12 18:45:10 - log: [build-engine]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\cocos\2d\renderer\native-2d.ts to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\cocos\2d\renderer\native-2d-empty.ts
+2025-9-12 18:45:12 - log: [build-engine]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\cocos\spine\lib\spine-version.ts to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\cocos\spine\lib\spine-version-3.8.ts
+2025-9-12 18:45:13 - log: [build-engine]Redirect module pal/system-info to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\pal\system-info\web\system-info.ts
+2025-9-12 18:45:14 - log: [build-engine]Redirect module internal:native to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\cocos\native-binding\impl.ts
+2025-9-12 18:45:17 - log: [build-engine]Redirect module pal/audio to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\pal\audio\web\player.ts
+2025-9-12 18:45:17 - log: [build-engine]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\cocos\spine\lib\spine-instantiate.ts to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\cocos\spine\lib\spine-instantiate-3.8.ts
+2025-9-12 18:45:17 - log: [build-engine]Redirect module pal/minigame to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\pal\minigame\non-minigame.ts
+2025-9-12 18:45:17 - log: [build-engine]Redirect module pal/screen-adapter to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\pal\screen-adapter\web\screen-adapter.ts
+2025-9-12 18:45:18 - log: [build-engine]Redirect module pal/wasm to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\pal\wasm\wasm-web.ts
+2025-9-12 18:45:18 - log: [build-engine]Redirect module pal/env to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\pal\env\web\env.tsRedirect module pal/pacer to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\pal\pacer\pacer-web.ts
+2025-9-12 18:45:19 - log: [build-engine]Redirect module pal/input to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\pal\input\web\index.ts
+2025-9-12 18:45:20 - log: [build-engine]Redirect module C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\cocos\animation\marionette\pose-graph\runtime-exports.ts to C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\cocos\animation\marionette\pose-graph\runtime-exports-empty.ts
+2025-9-12 18:45:23 - log: [build-engine]Rollup warning 'THIS_IS_UNDEFINED' is omitted for C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\node_modules\@cocos\dragonbones-js\out\dragonBones.js
+2025-9-12 18:45:23 - log: [build-engine]Rollup warning 'THIS_IS_UNDEFINED' is omitted for C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\node_modules\@cocos\dragonbones-js\out\dragonBones.js
+2025-9-12 18:45:29 - log: [build-engine]==== Performance ===={"# BUILD":[35582.5684,1846203192,1988042412],"## initialize":[15944.605699999996,412429344,554620120],"- plugin 6 (node-resolve) - buildStart":[0.050299999998969724,-450936,141863128],"- plugin 8 (commonjs) - buildStart":[0.015200000001641456,3324,141867260],"- plugin 9 (@cocos/typescript) - buildStart":[15944.4876,412750548,554618128],"## generate module graph":[16595.5545,1325768600,1880389308],"- plugin 0 (commonjs--resolver) - resolveId":[16.75869999997667,9719320,1878382492],"- plugin 1 (@cocos/ccbuild|external-loader) - resolveId":[5.889099999978498,1229532,1877474840],"- plugin 2 (@cocos/ccbuild|module-overrides) - resolveId":[9.04239999994752,-4292548,1877481580],"- plugin 3 (virtual) - resolveId":[16.992700000271725,2099832,1877483344],"- plugin 1 (@cocos/ccbuild|external-loader) - load":[1.8661999998803367,94604,1878401304],"- plugin 2 (@cocos/ccbuild|module-overrides) - load":[6.673099999919941,987400,1878402468],"- plugin 3 (virtual) - load":[1.1768000000229222,-304104,1878402964],"- plugin 7 (json) - transform":[2.639299999907962,1191980,1878407228],"- plugin 8 (commonjs) - transform":[473.97720000003756,42205732,1878408528],"- plugin 10 (babel) - transform":[201.89600000002247,8088484,1878410036],"generate ast":[915.0360000000583,326392428,1878416272],"- plugin 4 (@cocos/ccbuild|module-query-plugin) - resolveId":[11.317800000324496,-678152,1877521612],"- plugin 5 (ts-paths) - resolveId":[4.7593000000706525,570684,1877596120],"- plugin 9 (@cocos/typescript) - resolveId":[2422.7592000000077,-97054700,1877699668],"- plugin 10 (babel) - resolveId":[1.3661999999603722,126292,1877714104],"- plugin 6 (node-resolve) - resolveId":[3.4781000000148197,642712,1732210468],"- plugin 6 (node-resolve) - load":[1.0640999999814085,277676,1878403468],"- plugin 8 (commonjs) - load":[1.2766999999075779,396732,1878404372],"- plugin 9 (@cocos/typescript) - load":[20.968999999975495,-1755208,1732238552],"- plugin 10 (babel) - load":[99.1753999999928,4667504,1732248804],"## sort and bind modules":[214.00600000000122,22325048,1902714428],"## mark included statements":[2817.9761999999973,93150980,1995865440],"treeshaking pass 1":[672.6803,63929100,1966932128],"treeshaking pass 2":[294.7220000000016,3792436,1970724596],"treeshaking pass 3":[138.34539999999834,4254056,1974978684],"treeshaking pass 4":[106.67670000000362,3448340,1978427056],"treeshaking pass 5":[108.83160000000498,-427804,1977999284],"treeshaking pass 6":[355.6751000000004,11930120,1989929436],"treeshaking pass 7":[183.92090000000462,520832,1990450300],"treeshaking pass 8":[131.02730000000156,923764,1991374096],"treeshaking pass 9":[223.049500000001,4428512,1995802640],"treeshaking pass 10":[140.95939999999973,-7558792,1988243880],"treeshaking pass 11":[115.65580000000045,5501268,1993745180],"treeshaking pass 12":[114.86970000000292,-4282060,1989463152],"treeshaking pass 13":[119.25310000000172,3300248,1992763432],"treeshaking pass 14":[111.27150000000256,3101712,1995865176],"- plugin 8 (commonjs) - buildEnd":[0.0054000000018277206,244,1995868124],"- plugin 9 (@cocos/typescript) - buildEnd":[10.24829999999929,-7826788,1988041368]}====             ====
+2025-9-12 18:45:43 - debug: excute-script over with build-engine 75423ms
+2025-9-12 18:45:43 - debug: build engine done: output: C:\Users\lenovo\AppData\Local\Temp\CocosCreator\3.8.6\builder\engine\42ad0d885e07b754054dd8d44ff6579b
+2025-9-12 18:45:43 - debug: 构建引擎脚本 in (75527 ms) √, progress: 9%
+2025-9-12 18:45:43 - debug: Copy plugin script ..., progress: 9%
+2025-9-12 18:45:43 - debug: Generate import-map..., progress: 9%
+2025-9-12 18:45:43 - debug: // ---- build task 打包脚本 ---- (83867ms)
+2025-9-12 18:45:43 - log: run build task 打包脚本 success in 1 min 23 s√, progress: 11%
+2025-9-12 18:45:43 - debug: [Build Memory track]: 打包脚本 start:231.62MB, end 230.77MB, increase: -861.55KB
+2025-9-12 18:45:43 - debug: Build Assets start, progress: 11%
+2025-9-12 18:45:43 - debug: // ---- build task Build Assets ----
+2025-9-12 18:45:43 - debug: Build bundles..., progress: 11%
+2025-9-12 18:45:43 - debug: Pack Images start, progress: 11%
+2025-9-12 18:45:43 - debug: Pack Images start, progress: 13%
+2025-9-12 18:45:43 - debug: builder:pack-auto-atlas-image (45ms)
+2025-9-12 18:45:43 - debug: Pack Images success, progress: 11%
+2025-9-12 18:45:43 - debug: Pack Images success, progress: 13%
+2025-9-12 18:45:43 - debug: Compress image start..., progress: 11%
+2025-9-12 18:45:43 - debug: Compress image start..., progress: 13%
+2025-9-12 18:45:43 - group: Compress image...
+2025-9-12 18:45:43 - debug: sort compress task {}
+2025-9-12 18:45:43 - debug: Num of all image compress task 0, really: 0, configTasks: 0
+2025-9-12 18:45:43 - debug: No image need to compress
+2025-9-12 18:45:43 - groupEnd: Compress image...
+2025-9-12 18:45:43 - debug: Compress image success..., progress: 11%
+2025-9-12 18:45:43 - debug: Compress image success..., progress: 13%
+2025-9-12 18:45:43 - debug: Output asset in bundles start, progress: 11%
+2025-9-12 18:45:43 - debug: Output asset in bundles start, progress: 13%
+2025-9-12 18:45:43 - debug: Handle all json groups in bundle internal
+2025-9-12 18:45:43 - debug: handle json group
+2025-9-12 18:45:43 - debug: Handle all json groups in bundle resources
+2025-9-12 18:45:43 - debug: handle json group
+2025-9-12 18:45:43 - debug: Handle all json groups in bundle main
+2025-9-12 18:45:43 - debug: handle json group
+2025-9-12 18:45:43 - debug: handle single json
+2025-9-12 18:45:43 - debug: Json group(0377be06f) compile success，json number: 6
+2025-9-12 18:45:43 - debug: Json group(0699aaa4c) compile success，json number: 6
+2025-9-12 18:45:43 - warn: Missing class: 2e545g8alxLN4SVwMfnHjRQ
+2025-9-12 18:45:43 - debug: Json group(0fcbd05f8) compile success，json number: 6
+2025-9-12 18:45:43 - debug: handle single json
+2025-9-12 18:45:43 - debug: Json group(04e5da602) compile success，json number: 6
+2025-9-12 18:45:43 - debug: Json group(0d8de4ad8) compile success，json number: 6
+2025-9-12 18:45:43 - debug: handle single json
+2025-9-12 18:45:43 - debug: Output asset in bundles success, progress: 11%
+2025-9-12 18:45:43 - debug: Output asset in bundles success, progress: 13%
+2025-9-12 18:45:43 - debug: Output asset in bundles start, progress: 11%
+2025-9-12 18:45:43 - debug: Output asset in bundles start, progress: 13%
+2025-9-12 18:45:43 - debug: compress config of bundle internal...
+2025-9-12 18:45:43 - debug: compress config of bundle internal success
+2025-9-12 18:45:43 - debug: compress config of bundle resources...
+2025-9-12 18:45:43 - debug: compress config of bundle resources success
+2025-9-12 18:45:43 - debug: compress config of bundle main...
+2025-9-12 18:45:43 - debug: compress config of bundle main success
+2025-9-12 18:45:43 - debug: output config of bundle internal
+2025-9-12 18:45:43 - debug: output config of bundle internal success
+2025-9-12 18:45:43 - debug: output config of bundle resources
+2025-9-12 18:45:43 - debug: output config of bundle resources success
+2025-9-12 18:45:43 - debug: output config of bundle main
+2025-9-12 18:45:43 - debug: output config of bundle main success
+2025-9-12 18:45:43 - debug: Output asset in bundles success, progress: 11%
+2025-9-12 18:45:43 - debug: Output asset in bundles success, progress: 13%
+2025-9-12 18:45:43 - debug: // ---- build task Build Assets ---- (635ms)
+2025-9-12 18:45:43 - log: run build task Build Assets success in 635 ms√, progress: 14%
+2025-9-12 18:45:43 - debug: [Build Memory track]: Build Assets start:230.81MB, end 253.04MB, increase: 22.23MB
+2025-9-12 18:45:43 - debug: 整理部分构建选项内数据到 settings.json start, progress: 14%
+2025-9-12 18:45:43 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-9-12 18:45:43 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (24ms)
+2025-9-12 18:45:43 - log: run build task 整理部分构建选项内数据到 settings.json success in 24 ms√, progress: 14%
+2025-9-12 18:45:43 - debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:253.13MB, end 253.19MB, increase: 66.80KB
+2025-9-12 18:45:43 - debug: 填充脚本数据到 settings.json start, progress: 14%
+2025-9-12 18:45:43 - debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-9-12 18:45:44 - debug: // ---- build task 填充脚本数据到 settings.json ---- (26ms)
+2025-9-12 18:45:44 - log: run build task 填充脚本数据到 settings.json success in 26 ms√, progress: 15%
+2025-9-12 18:45:44 - debug: [Build Memory track]: 填充脚本数据到 settings.json start:253.23MB, end 253.30MB, increase: 68.02KB
+2025-9-12 18:45:44 - debug: 整理部分构建选项内数据到 settings.json start, progress: 15%
+2025-9-12 18:45:44 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-9-12 18:45:44 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (26ms)
+2025-9-12 18:45:44 - log: run build task 整理部分构建选项内数据到 settings.json success in 26 ms√, progress: 16%
+2025-9-12 18:45:44 - debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:253.34MB, end 253.52MB, increase: 179.69KB
+2025-9-12 18:45:44 - debug: web-desktop:(onBeforeCompressSettings) start..., progress: 16%
+2025-9-12 18:45:44 - debug: // ---- build task web-desktop：onBeforeCompressSettings ----
+2025-9-12 18:45:44 - debug: // ---- build task web-desktop：onBeforeCompressSettings ---- (26ms)
+2025-9-12 18:45:44 - debug: web-desktop:(onBeforeCompressSettings) in 26 ms ✓, progress: 17%
+2025-9-12 18:45:44 - debug: cocos-service:(onBeforeCompressSettings) start..., progress: 17%
+2025-9-12 18:45:44 - debug: // ---- build task cocos-service：onBeforeCompressSettings ----
+2025-9-12 18:45:44 - debug: // ---- build task cocos-service：onBeforeCompressSettings ---- (30ms)
+2025-9-12 18:45:44 - debug: cocos-service:(onBeforeCompressSettings) in 30 ms ✓, progress: 18%
+2025-9-12 18:45:44 - debug: 整理静态模板文件 start, progress: 18%
+2025-9-12 18:45:44 - debug: // ---- build task 整理静态模板文件 ----
+2025-9-12 18:45:44 - debug: // ---- build task 整理静态模板文件 ---- (102ms)
+2025-9-12 18:45:44 - log: run build task 整理静态模板文件 success in 102 ms√, progress: 20%
+2025-9-12 18:45:44 - debug: [Build Memory track]: 整理静态模板文件 start:253.78MB, end 257.14MB, increase: 3.36MB
+2025-9-12 18:45:44 - debug: cocos-service:(onAfterCompressSettings) start..., progress: 20%
+2025-9-12 18:45:44 - debug: // ---- build task cocos-service：onAfterCompressSettings ----
+2025-9-12 18:45:44 - debug: // ---- build task cocos-service：onAfterCompressSettings ---- (34ms)
+2025-9-12 18:45:44 - debug: cocos-service:(onAfterCompressSettings) in 34 ms ✓, progress: 21%
+2025-9-12 18:45:44 - debug: web-desktop:(onBeforeCopyBuildTemplate) start..., progress: 21%
+2025-9-12 18:45:44 - debug: // ---- build task web-desktop：onBeforeCopyBuildTemplate ----
+2025-9-12 18:45:44 - debug: // ---- build task web-desktop：onBeforeCopyBuildTemplate ---- (115ms)
+2025-9-12 18:45:44 - debug: web-desktop:(onBeforeCopyBuildTemplate) in 115 ms ✓, progress: 22%
+2025-9-12 18:45:44 - debug: 给所有的资源加上 MD5 后缀 start, progress: 22%
+2025-9-12 18:45:44 - debug: // ---- build task 给所有的资源加上 MD5 后缀 ----
+2025-9-12 18:45:44 - debug: // ---- build task 给所有的资源加上 MD5 后缀 ---- (24ms)
+2025-9-12 18:45:44 - log: run build task 给所有的资源加上 MD5 后缀 success in 24 ms√, progress: 27%
+2025-9-12 18:45:44 - debug: [Build Memory track]: 给所有的资源加上 MD5 后缀 start:254.51MB, end 254.57MB, increase: 66.64KB
+2025-9-12 18:45:44 - debug: cocos-service:(onAfterBuild) start..., progress: 27%
+2025-9-12 18:45:44 - debug: // ---- build task cocos-service：onAfterBuild ----
+2025-9-12 18:45:44 - debug: // ---- build task cocos-service：onAfterBuild ---- (37ms)
+2025-9-12 18:45:44 - debug: cocos-service:(onAfterBuild) in 37 ms ✓, progress: 28%
+2025-9-12 18:45:44 - debug: adsense-h5g-plugin:(onAfterBuild) start..., progress: 28%
+2025-9-12 18:45:44 - debug: // ---- build task adsense-h5g-plugin：onAfterBuild ----
+2025-9-12 18:45:44 - debug: // ---- build task adsense-h5g-plugin：onAfterBuild ---- (23ms)
+2025-9-12 18:45:44 - debug: adsense-h5g-plugin:(onAfterBuild) in 23 ms ✓, progress: 29%
+2025-9-12 18:45:44 - log: Asset DB is resume!
+2025-9-12 18:45:44 - debug: builder:build-project-total (85578ms)
+2025-9-12 18:45:44 - warn: Missing class: 2e545g8alxLN4SVwMfnHjRQ
+2025-9-12 18:45:44 - debug: TypeError: Cannot read properties of null (reading 'constructor')    at Function._findComponents (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:54146:24)    at Function._findChildComponents (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:54178:18)    at Function._findChildComponents (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:54180:20)    at Scene.getComponentsInChildren (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:54785:18)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:4961    at Array.forEach (<anonymous>)    at collectCompsFromScene (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:4941)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:4215    at Array.forEach (<anonymous>)    at collectMetricFromScene (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:4203)    at collectMetricFromAsset (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:3569)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:3270    at async Promise.all (index 25)    at collectMetricFromBundle (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:3156)    at collectMetricFromResult (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:2950)    at BuildTask.addStatistics (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:2636)    at BuildTask.postBuild (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:6827)    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:5323)    at build (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4259)    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+2025-9-12 18:45:44 - debug: build success in 85578!
+2025-9-12 18:45:44 - debug: [Build Memory track]: builder:build-project-total start:200.13MB, end 257.13MB, increase: 57.00MB
+2025-9-12 18:45:44 - debug: ================================ build -> run Task (web-desktop) Finished in (1 min 25 s)ms ================================
+2025-9-12 18:46:40 - debug: =================================== build -> run Task (web-desktop) Start ================================
+2025-9-12 18:46:40 - debug: Start build task, options:{"nextStages":["run"],"name":"dragon","server":"","engineModulesConfigKey":"defaultConfig","platform":"web-desktop","buildPath":"project://build","debug":false,"buildMode":"normal","mangleProperties":false,"md5Cache":false,"skipCompressTexture":false,"sourceMaps":false,"overwriteProjectSettings":{"includeModules":{"gfx-webgl2":"on","physics":"inherit-project-setting","physics-2d":"inherit-project-setting"},"macroConfig":{"cleanupImageCache":"inherit-project-setting"}},"nativeCodeBundleMode":"both","polyfills":{"asyncFunctions":true},"experimentalEraseModules":false,"startSceneAssetBundle":false,"bundleConfigs":[],"inlineEnum":true,"useBuiltinServer":false,"md5CacheOptions":{"excludes":[],"includes":[],"replaceOnly":[],"handleTemplateMd5Link":true},"mainBundleIsRemote":false,"mainBundleCompressionType":"merge_dep","useSplashScreen":true,"bundleCommonChunk":false,"packAutoAtlas":true,"startScene":"7b06393d-1e0f-4aa6-bd33-351a996e6d99","outputName":"web-desktop","taskName":"web-desktop","scenes":[{"url":"db://assets/scene.scene","uuid":"7b06393d-1e0f-4aa6-bd33-351a996e6d99"},{"url":"db://assets/Ghost Archer - Giant Dragon 3D Model/dragon/scene.scene","uuid":"87a98c7b-6402-4391-9397-19ad7d0dd3c1"}],"wasmCompressionMode":false,"packages":{"adsense-h5g-plugin":{"enableAdsense":false,"enableTestAd":false,"__version__":"1.0.1","AFPHostPropertyCode":"ca-host-pub-5396158963872751","AFPHostDomain":"douyougame.com","otherAFPHostPropertyCode":"","otherAFPDomain":""},"web-desktop":{"useWebGPU":false,"resolution":{"designWidth":1280,"designHeight":960},"__version__":"1.0.1"}},"__version__":"1.3.9","logDest":"project://temp/builder/log/web-desktop2025-8-26 13-21.log","buildStageGroup":{"build":["run"]}}
+2025-9-12 18:46:40 - debug: Build with Cocos Creator 3.8.6
+2025-9-12 18:46:40 - debug: cocos-service:(onBeforeBuild) start..., progress: 0%
+2025-9-12 18:46:40 - debug: // ---- build task cocos-service：onBeforeBuild ----
+2025-9-12 18:46:40 - debug: // ---- build task cocos-service：onBeforeBuild ---- (13ms)
+2025-9-12 18:46:40 - debug: cocos-service:(onBeforeBuild) in 13 ms ✓, progress: 1%
+2025-9-12 18:46:40 - debug: scene:(onBeforeBuild) start..., progress: 1%
+2025-9-12 18:46:40 - debug: // ---- build task scene：onBeforeBuild ----
+2025-9-12 18:46:40 - debug: // ---- build task scene：onBeforeBuild ---- (24ms)
+2025-9-12 18:46:40 - debug: scene:(onBeforeBuild) in 24 ms ✓, progress: 2%
+2025-9-12 18:46:40 - debug: Start lock asset db..., progress: 2%
+2025-9-12 18:46:40 - log: Asset DB is paused with build!
+2025-9-12 18:46:40 - debug: Query all assets info in project
+2025-9-12 18:46:40 - debug: init custom config: keepNodeUuid: false, useCache: true
+2025-9-12 18:46:40 - debug: web-desktop:(onAfterInit) start..., progress: 2%
+2025-9-12 18:46:40 - debug: // ---- build task web-desktop：onAfterInit ----
+2025-9-12 18:46:40 - debug: // ---- build task web-desktop：onAfterInit ---- (14ms)
+2025-9-12 18:46:40 - debug: web-desktop:(onAfterInit) in 14 ms ✓, progress: 3%
+2025-9-12 18:46:40 - debug: cocos-service:(onAfterInit) start..., progress: 3%
+2025-9-12 18:46:40 - debug: // ---- build task cocos-service：onAfterInit ----
+2025-9-12 18:46:40 - debug: // ---- build task cocos-service：onAfterInit ---- (25ms)
+2025-9-12 18:46:40 - debug: cocos-service:(onAfterInit) in 25 ms ✓, progress: 4%
+2025-9-12 18:46:40 - debug: Skip compress image, progress: 0%
+2025-9-12 18:46:40 - debug: adsense-h5g-plugin:(onBeforeBundleInit) start..., progress: 4%
+2025-9-12 18:46:40 - debug: adsense-h5g-plugin:(onBeforeBundleInit) start..., progress: 0%
+2025-9-12 18:46:40 - debug: // ---- build task adsense-h5g-plugin：onBeforeBundleInit ----
+2025-9-12 18:46:40 - debug: [adsense-h5g-plugin] remove script success
+2025-9-12 18:46:40 - debug: // ---- build task adsense-h5g-plugin：onBeforeBundleInit ---- (24ms)
+2025-9-12 18:46:40 - debug: adsense-h5g-plugin:(onBeforeBundleInit) in 24 ms ✓, progress: 4%
+2025-9-12 18:46:40 - debug: adsense-h5g-plugin:(onBeforeBundleInit) in 24 ms ✓, progress: 7%
+2025-9-12 18:46:40 - debug: Init all bundles start..., progress: 4%
+2025-9-12 18:46:40 - debug: Init all bundles start..., progress: 7%
+2025-9-12 18:46:40 - debug: Num of bundles: 3..., progress: 4%
+2025-9-12 18:46:40 - debug: Num of bundles: 3..., progress: 7%
+2025-9-12 18:46:40 - debug: web-desktop:(onAfterBundleInit) start..., progress: 4%
+2025-9-12 18:46:40 - debug: web-desktop:(onAfterBundleInit) start..., progress: 7%
+2025-9-12 18:46:40 - debug: // ---- build task web-desktop：onAfterBundleInit ----
+2025-9-12 18:46:40 - debug: // ---- build task web-desktop：onAfterBundleInit ---- (39ms)
+2025-9-12 18:46:40 - debug: web-desktop:(onAfterBundleInit) in 39 ms ✓, progress: 4%
+2025-9-12 18:46:40 - debug: web-desktop:(onAfterBundleInit) in 39 ms ✓, progress: 13%
+2025-9-12 18:46:40 - debug: 查询 Asset Bundle start, progress: 4%
+2025-9-12 18:46:40 - debug: // ---- build task 查询 Asset Bundle ----
+2025-9-12 18:46:40 - debug: Init bundle root assets start..., progress: 4%
+2025-9-12 18:46:40 - debug: Init bundle root assets start..., progress: 13%
+2025-9-12 18:46:40 - debug: Query preload assets/scripts from cc.config.json: 60f7195c-ec2a-45eb-ba94-8955f60e81d0,1c02ae6f-4492-4915-b8f8-7492a3b1e4cd,810e96e4-e456-4468-9b59-f4e8f39732c0,efe8e2a3-eace-427b-b4f1-cb8a937ec77d,e9aa9a3e-5b2b-4ac7-a2c7-073de2b2b24f,8bbdbcdd-5cd4-4100-b6d5-b7c9625b6107,50f4348b-c883-4e2f-8f11-ce233b859fa1,fda095cb-831d-4601-ad94-846013963de8,f92806d7-1768-443f-afe8-12bcde84d0f0,dd3a144d-ab7f-41f0-82b8-2e43a090d496,f0416e68-0200-4b77-a926-4f9d16e494da,511d2633-09a7-4bdd-ac42-f778032124b3,5d45aa00-e064-4938-b314-4265f0c2258c,9361fd90-ba52-4f84-aa93-6e878fd576ca,970b0598-bcb0-4714-91fb-2e81440dccd8,bcd64cc6-2dd9-43f6-abbe-66318d332032,d930590d-bb92-4cc8-8bd1-23cd027f9edf,a3cd009f-0ab0-420d-9278-b9fdab939bbc,6a2d0734-bd9e-4ddf-946e-caa52498cb75,c27215d8-6835-4b68-bfbb-bdeac6100c04,b5d6115f-0370-4d7c-aad3-c194cc71cf98,d1346436-ac96-4271-b863-1f4fdead95b0,971bdb23-3ff6-43eb-b422-1c30165a3663,17debcc3-0a6b-4b8a-b00b-dc58b885581e,711ebe11-f673-4cd9-9a83-63c60ba54c5b,c0143906-9aed-447e-9436-2ae8512d1b6e,14da1725-c4c2-42b4-ab08-ee0aeb6898b3,081cab31-dccd-428e-8652-f2404cc81c47,78e0584a-4343-4727-8f37-e14e65c2a2db,ba21476f-2866-4f81-9c4d-6e359316e448,871c3b6c-7379-419d-bda3-794b239ab90d,1d08ef62-a503-4ce2-8b9a-46c90873f7d3,ff9b0199-ce04-4cfe-86cc-6c719f08d6e4,de1c2107-70c8-4021-8459-6399f24d01c6,cbf30902-517f-40dc-af90-a550bac27cf1
+2025-9-12 18:46:40 - debug:   Number of all scenes: 3
+2025-9-12 18:46:40 - debug:   Number of all scripts: 12
+2025-9-12 18:46:40 - debug:   Number of other assets: 405
+2025-9-12 18:46:40 - debug: Init bundle root assets success..., progress: 4%
+2025-9-12 18:46:40 - debug: Init bundle root assets success..., progress: 13%
+2025-9-12 18:46:40 - debug: reload all scripts.
+2025-9-12 18:46:40 - debug: [[Executor]] reload before lock
+2025-9-12 18:46:40 - debug: Set detail map pack:///resolution-detail-map.json: {  "./chunks/2d/2d9aaf22162ebeb2966554fb91bfa46447310270.js": {    "__unresolved_1": {      "error": "Error: 以 file:///D:/project_meian/dragon_last/dragon/assets/scripts/GameLogic.ts 为起点找不到模块 \"./TTSService\"",      "messages": [        {          "level": "warn",          "text": "你是否遗漏了扩展名？请注意你不能在模块说明符中省略扩展名。"        }      ]    }  }}
+2025-9-12 18:46:40 - groupCollapsed: Invalidate all modules
+2025-9-12 18:46:40 - debug: Unregister BuiltinPipelineSettings
+2025-9-12 18:46:40 - debug: Unregister BuiltinPipelinePassBuilder
+2025-9-12 18:46:40 - debug: Unregister BuiltinDepthOfFieldPass
+2025-9-12 18:46:40 - debug: Unregister DebugViewRuntimeControl
+2025-9-12 18:46:40 - debug: Unregister AnimationButton
+2025-9-12 18:46:40 - debug: Unregister HotspotSpec
+2025-9-12 18:46:40 - debug: Unregister HotspotAnimClick
+2025-9-12 18:46:40 - debug: Unregister TTSService
+2025-9-12 18:46:40 - debug: Unregister TouchProbe
+2025-9-12 18:46:40 - debug: Unregister ChatService
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/d2/d208b01558c13077e4a9c9f1302dfbf2b2122e40.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/6a/6a5019a719a9014c047e67aa1cf34453ab8392ce.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/36/36278e5c964e5e2f737bca1654894a5a7b2a7063.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/98/9846cefb9cb6e16313f2e5e80bbb689314385757.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/b3/b37de22ab9dff6e9f979ab9e517f60b5b4ae4ba5.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/38/383c24386be9d9de15fc0c17a8951753b54d596a.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/49/49c387c7d23ec5c771c1bd713cdd20f77551061d.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/a6/a61229e43c0bb68a04651a30c31867c8ef218a1d.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/64/648e6b00d32266f6d4a85f11eea6080ff93cad20.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/2d/2d9aaf22162ebeb2966554fb91bfa46447310270.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/be/be05e6d5fc51b95f823715894d64f7bb641355fa.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/96/96d0cc5035c3fe985247dd5b42b1cd998c7fbc3d.js'
+2025-9-12 18:46:40 - debug: Invalidating 'pack:///chunks/94/9484d016a975e43c9bae43a52f9dd1dd7e30560b.js'
+2025-9-12 18:46:40 - groupEnd: Invalidate all modules
+2025-9-12 18:46:40 - groupCollapsed: Imports all modules
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/93/93ba276ea7b26ffcdc433fab14afc1ed6f05647b.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/6a/6a5019a719a9014c047e67aa1cf34453ab8392ce.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/38/383c24386be9d9de15fc0c17a8951753b54d596a.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Register BuiltinPipelineSettings
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/36/36278e5c964e5e2f737bca1654894a5a7b2a7063.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Register BuiltinPipelinePassBuilder
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/b3/b37de22ab9dff6e9f979ab9e517f60b5b4ae4ba5.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/98/9846cefb9cb6e16313f2e5e80bbb689314385757.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Register BuiltinDepthOfFieldPass
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/d2/d208b01558c13077e4a9c9f1302dfbf2b2122e40.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Register DebugViewRuntimeControl
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/49/49c387c7d23ec5c771c1bd713cdd20f77551061d.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Register AnimationButton
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/a6/a61229e43c0bb68a04651a30c31867c8ef218a1d.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Register HotspotSpec
+2025-9-12 18:46:40 - debug: [[Executor]] Register HotspotAnimClick
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/64/648e6b00d32266f6d4a85f11eea6080ff93cad20.js" loaded.
+2025-9-12 18:46:40 - warn: 你是否遗漏了扩展名？请注意你不能在模块说明符中省略扩展名。
+2025-9-12 18:46:40 - warn: Error: Error: 以 file:///D:/project_meian/dragon_last/dragon/assets/scripts/GameLogic.ts 为起点找不到模块 "./TTSService"    at rejector (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:759:15)    at ExecutorSystem.resolve [as _detailResolve] (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:777:13)    at ExecutorSystem._resolve (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\editor-systemjs\index.ts:137:14)    at SystemJS.resolve (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\editor-systemjs\index.ts:36:23)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:355:37    at Array.map (<anonymous>)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:353:41    at file:///D:/project_meian/dragon_last/dragon/temp/programming/packer-driver/targets/editor/chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js:13:13    at Object.execute (file:///D:/project_meian/dragon_last/dragon/temp/programming/packer-driver/targets/editor/chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js:8:7)    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:2453    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1191    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1588)    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1359)    at loadScript (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1706)    at BundleManager.loadScript (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\bundle\index.ccc:1:2774)    at BundleManager.initAsset (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\bundle\index.ccc:1:4139)    at BuildTask.handle (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\tasks\data-task\asset.ccc:1:43)    at BuildTask.runBuildTask (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:13223)    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3913)    at build (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4259)    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+2025-9-12 18:46:40 - log: pack:///chunks/2d/2d9aaf22162ebeb2966554fb91bfa46447310270.jsError: Error: 以 file:///D:/project_meian/dragon_last/dragon/assets/scripts/GameLogic.ts 为起点找不到模块 "./TTSService"    at rejector (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:759:15)    at ExecutorSystem.resolve [as _detailResolve] (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:777:13)    at ExecutorSystem._resolve (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\editor-systemjs\index.ts:137:14)    at SystemJS.resolve (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\editor-systemjs\index.ts:36:23)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:355:37    at Array.map (<anonymous>)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\static\executor\systemjs-bridge\out\index.js:353:41    at file:///D:/project_meian/dragon_last/dragon/temp/programming/packer-driver/targets/editor/chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js:13:13    at Object.execute (file:///D:/project_meian/dragon_last/dragon/temp/programming/packer-driver/targets/editor/chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js:8:7)    at Executor._importPrerequisiteModules (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:358:13)    at Executor.reload (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\node_modules\@editor\lib-programming\src\executor\index.ts:235:13)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:2453    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1191    at GlobalEnv.processQueue (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1588)    at GlobalEnv.record (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1359)    at loadScript (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\script\load-script.ccc:1:1706)    at BundleManager.loadScript (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\bundle\index.ccc:1:2774)    at BundleManager.initAsset (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\asset-handler\bundle\index.ccc:1:4139)    at BuildTask.handle (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\tasks\data-task\asset.ccc:1:43)    at BuildTask.runBuildTask (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:13223)    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:3913)    at build (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4259)    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)false
+2025-9-12 18:46:40 - debug: [[Executor]] Register TTSService
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/be/be05e6d5fc51b95f823715894d64f7bb641355fa.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Register TouchProbe
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/96/96d0cc5035c3fe985247dd5b42b1cd998c7fbc3d.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Register ChatService
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/94/9484d016a975e43c9bae43a52f9dd1dd7e30560b.js" loaded.
+2025-9-12 18:46:40 - debug: [[Executor]] Module "pack:///chunks/6d/6d8fd2b0177941b032ddc0733af48a561fb60657.js" loaded.
+2025-9-12 18:46:40 - groupEnd: Imports all modules
+2025-9-12 18:46:40 - debug: [[Executor]] after unlock
+2025-9-12 18:46:40 - debug: Incremental keys: 
+2025-9-12 18:46:40 - debug: Init bundle share assets start..., progress: 4%
+2025-9-12 18:46:40 - debug: Init bundle share assets start..., progress: 13%
+2025-9-12 18:46:40 - warn: Missing class: 2e545g8alxLN4SVwMfnHjRQ
+2025-9-12 18:46:40 - debug: Init bundle share assets success..., progress: 4%
+2025-9-12 18:46:40 - debug: Init bundle share assets success..., progress: 13%
+2025-9-12 18:46:40 - error: Script "2e545g8alxLN4SVwMfnHjRQ" attached to "chatbox" in scene "scene" is missing or invalid. Detailed information:Node path: "Canvas/chatbox"Asset url: "db://assets/scene"Script file: "D:\project_meian\dragon_last\dragon\assets\GameLogic.ts"Script deleted time: "2025/9/12 10:39:06"Script UUID: "2e54583c-6a5c-4b37-8495-c0c7e71e3450"Class ID: "2e545g8alxLN4SVwMfnHjRQ"
+2025-9-12 18:46:40 - debug: handle json group in bundle internal
+2025-9-12 18:46:40 - debug: handle json group in bundle internal success
+2025-9-12 18:46:40 - debug: handle json group in bundle resources
+2025-9-12 18:46:40 - debug: handle json group in bundle main
+2025-9-12 18:46:40 - debug: init image compress task 0 in bundle internal
+2025-9-12 18:46:40 - debug: handle json group in bundle resources success
+2025-9-12 18:46:40 - debug: init image compress task 0 in bundle resources
+2025-9-12 18:46:40 - debug: handle json group in bundle main success
+2025-9-12 18:46:40 - debug: init image compress task 0 in bundle main
+2025-9-12 18:46:40 - debug: // ---- build task 查询 Asset Bundle ---- (100ms)
+2025-9-12 18:46:40 - log: run build task 查询 Asset Bundle success in 100 ms√, progress: 6%
+2025-9-12 18:46:40 - debug: [Build Memory track]: 查询 Asset Bundle start:258.30MB, end 260.26MB, increase: 1.96MB
+2025-9-12 18:46:40 - debug: 查询 Asset Bundle start, progress: 6%
+2025-9-12 18:46:40 - debug: // ---- build task 查询 Asset Bundle ----
+2025-9-12 18:46:40 - debug: // ---- build task 查询 Asset Bundle ---- (25ms)
+2025-9-12 18:46:40 - log: run build task 查询 Asset Bundle success in 25 ms√, progress: 9%
+2025-9-12 18:46:40 - debug: [Build Memory track]: 查询 Asset Bundle start:260.29MB, end 260.41MB, increase: 127.72KB
+2025-9-12 18:46:40 - debug: 打包脚本 start, progress: 9%
+2025-9-12 18:46:40 - debug: // ---- build task 打包脚本 ----
+2025-9-12 18:46:40 - log: Run build task(build-script) in child, see: chrome://inspect/#devices
+2025-9-12 18:46:41 - log: [build-script]enter sub process 32900, C:\ProgramData\cocos\editors\Creator\3.8.6\CocosCreator.exe,C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\static\sub-process-index
+2025-9-12 18:46:43 - debug: excute-script over with build-script 2545ms
+2025-9-12 18:46:43 - debug: Generate systemJs..., progress: 9%
+2025-9-12 18:46:43 - log: Run build task(build-script) in child, see: chrome://inspect/#devices
+2025-9-12 18:46:45 - debug: excute-script over with build-script 1802ms
+2025-9-12 18:46:45 - debug: 构建项目脚本 start..., progress: 9%
+2025-9-12 18:46:45 - debug: Build script in bundle start, progress: 9%
+2025-9-12 18:46:45 - debug: Build script in bundle start, progress: 13%
+2025-9-12 18:46:45 - log: Run build task(build-script) in child, see: chrome://inspect/#devices
+2025-9-12 18:46:47 - debug: excute-script over with build-script 1921ms
+2025-9-12 18:46:47 - debug: Copy externalScripts success!
+2025-9-12 18:46:47 - debug: Build script in bundle success, progress: 9%
+2025-9-12 18:46:47 - debug: Build script in bundle success, progress: 13%
+2025-9-12 18:46:47 - debug: 构建项目脚本 in (1978 ms) √, progress: 9%
+2025-9-12 18:46:47 - debug: 构建引擎脚本 start..., progress: 9%
+2025-9-12 18:46:47 - debug: mangleProperties is enabled, found engine-mangle-config.json, use it
+2025-9-12 18:46:47 - debug: Use cache engine: {link(C:\Users\lenovo\AppData\Local\Temp\CocosCreator\3.8.6\builder\engine\42ad0d885e07b754054dd8d44ff6579b)}
+2025-9-12 18:46:47 - debug: Use cache, md5String: debug=false,sourceMaps=false,includeModules=["2d","3d","affine-transform","animation","audio","base","custom-pipeline","dragon-bones","gfx-webgl","graphics","intersection-2d","light-probe","marionette","mask","particle","particle-2d","physics-2d-box2d","physics-ammo","primitive","profiler","rich-text","skeletal-animation","spine-3.8","terrain","tiled-map","tween","ui","ui-skew","video","websocket","webview","gfx-webgl2","custom-pipeline-builtin-scripts"],engineVersion="3.8.6",platform="HTML5",split=undefined,nativeCodeBundleMode="both",targets=undefined,entry="C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine",noDeprecatedFeatures=undefined,loose=true,assetURLFormat="runtime-resolved",flags={"DEBUG":false,"LOAD_BULLET_MANUALLY":false,"LOAD_SPINE_MANUALLY":false,"WEBGPU":false},preserveType=undefined,wasmCompressionMode=false,enableNamedRegisterForSystemJSModuleFormat=undefined,mangleProperties=false,inlineEnum=true,
+2025-9-12 18:46:47 - debug: Use cache, options: {  "debug": false,  "mangleProperties": false,  "inlineEnum": true,  "sourceMaps": false,  "includeModules": [    "2d",    "3d",    "affine-transform",    "animation",    "audio",    "base",    "custom-pipeline",    "dragon-bones",    "gfx-webgl",    "graphics",    "intersection-2d",    "light-probe",    "marionette",    "mask",    "particle",    "particle-2d",    "physics-2d-box2d",    "physics-ammo",    "primitive",    "profiler",    "rich-text",    "skeletal-animation",    "spine-3.8",    "terrain",    "tiled-map",    "tween",    "ui",    "ui-skew",    "video",    "websocket",    "webview",    "gfx-webgl2",    "custom-pipeline-builtin-scripts"  ],  "engineVersion": "3.8.6",  "md5Map": [],  "engineName": "cocos-js",  "platform": "HTML5",  "useCache": true,  "nativeCodeBundleMode": "both",  "wasmCompressionMode": false,  "assetURLFormat": "runtime-resolved",  "output": "D:\\project_meian\\dragon_last\\dragon\\build\\web-desktop\\cocos-js",  "flags": {    "DEBUG": false,    "LOAD_BULLET_MANUALLY": false,    "LOAD_SPINE_MANUALLY": false,    "WEBGPU": false  },  "entry": "C:\\ProgramData\\cocos\\editors\\Creator\\3.8.6\\resources\\resources\\3d\\engine"}
+2025-9-12 18:46:47 - debug: 构建引擎脚本 in (163 ms) √, progress: 9%
+2025-9-12 18:46:47 - debug: Copy plugin script ..., progress: 9%
+2025-9-12 18:46:47 - debug: Generate import-map..., progress: 9%
+2025-9-12 18:46:47 - debug: // ---- build task 打包脚本 ---- (6535ms)
+2025-9-12 18:46:47 - log: run build task 打包脚本 success in 6 s√, progress: 11%
+2025-9-12 18:46:47 - debug: [Build Memory track]: 打包脚本 start:260.52MB, end 260.78MB, increase: 267.17KB
+2025-9-12 18:46:47 - debug: Build Assets start, progress: 11%
+2025-9-12 18:46:47 - debug: // ---- build task Build Assets ----
+2025-9-12 18:46:47 - debug: Build bundles..., progress: 11%
+2025-9-12 18:46:47 - debug: Pack Images start, progress: 11%
+2025-9-12 18:46:47 - debug: Pack Images start, progress: 13%
+2025-9-12 18:46:47 - debug: builder:pack-auto-atlas-image (35ms)
+2025-9-12 18:46:47 - debug: Pack Images success, progress: 11%
+2025-9-12 18:46:47 - debug: Pack Images success, progress: 13%
+2025-9-12 18:46:47 - debug: Compress image start..., progress: 11%
+2025-9-12 18:46:47 - debug: Compress image start..., progress: 13%
+2025-9-12 18:46:47 - group: Compress image...
+2025-9-12 18:46:47 - debug: sort compress task {}
+2025-9-12 18:46:47 - debug: Num of all image compress task 0, really: 0, configTasks: 0
+2025-9-12 18:46:47 - debug: No image need to compress
+2025-9-12 18:46:47 - groupEnd: Compress image...
+2025-9-12 18:46:47 - debug: Compress image success..., progress: 11%
+2025-9-12 18:46:47 - debug: Compress image success..., progress: 13%
+2025-9-12 18:46:47 - debug: Output asset in bundles start, progress: 11%
+2025-9-12 18:46:47 - debug: Output asset in bundles start, progress: 13%
+2025-9-12 18:46:47 - debug: Handle all json groups in bundle internal
+2025-9-12 18:46:47 - debug: handle json group
+2025-9-12 18:46:47 - debug: Handle all json groups in bundle resources
+2025-9-12 18:46:47 - debug: handle json group
+2025-9-12 18:46:47 - debug: Handle all json groups in bundle main
+2025-9-12 18:46:47 - debug: handle json group
+2025-9-12 18:46:47 - debug: handle single json
+2025-9-12 18:46:47 - debug: Json group(0377be06f) compile success，json number: 6
+2025-9-12 18:46:47 - debug: Json group(0699aaa4c) compile success，json number: 6
+2025-9-12 18:46:47 - warn: Missing class: 2e545g8alxLN4SVwMfnHjRQ
+2025-9-12 18:46:47 - debug: Json group(04e5da602) compile success，json number: 6
+2025-9-12 18:46:47 - debug: Json group(0fcbd05f8) compile success，json number: 6
+2025-9-12 18:46:47 - debug: handle single json
+2025-9-12 18:46:47 - debug: Json group(0d8de4ad8) compile success，json number: 6
+2025-9-12 18:46:47 - debug: handle single json
+2025-9-12 18:46:47 - debug: Output asset in bundles success, progress: 11%
+2025-9-12 18:46:47 - debug: Output asset in bundles success, progress: 13%
+2025-9-12 18:46:47 - debug: Output asset in bundles start, progress: 11%
+2025-9-12 18:46:47 - debug: Output asset in bundles start, progress: 13%
+2025-9-12 18:46:47 - debug: compress config of bundle internal...
+2025-9-12 18:46:47 - debug: compress config of bundle internal success
+2025-9-12 18:46:47 - debug: compress config of bundle resources...
+2025-9-12 18:46:47 - debug: compress config of bundle resources success
+2025-9-12 18:46:47 - debug: compress config of bundle main...
+2025-9-12 18:46:47 - debug: compress config of bundle main success
+2025-9-12 18:46:47 - debug: output config of bundle internal
+2025-9-12 18:46:47 - debug: output config of bundle internal success
+2025-9-12 18:46:47 - debug: output config of bundle resources
+2025-9-12 18:46:47 - debug: output config of bundle resources success
+2025-9-12 18:46:47 - debug: output config of bundle main
+2025-9-12 18:46:47 - debug: output config of bundle main success
+2025-9-12 18:46:47 - debug: Output asset in bundles success, progress: 11%
+2025-9-12 18:46:47 - debug: Output asset in bundles success, progress: 13%
+2025-9-12 18:46:47 - debug: // ---- build task Build Assets ---- (346ms)
+2025-9-12 18:46:47 - log: run build task Build Assets success in 346 ms√, progress: 14%
+2025-9-12 18:46:47 - debug: [Build Memory track]: Build Assets start:260.81MB, end 254.48MB, increase: -6479.21KB
+2025-9-12 18:46:47 - debug: 整理部分构建选项内数据到 settings.json start, progress: 14%
+2025-9-12 18:46:47 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-9-12 18:46:47 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (23ms)
+2025-9-12 18:46:47 - log: run build task 整理部分构建选项内数据到 settings.json success in 23 ms√, progress: 14%
+2025-9-12 18:46:47 - debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:254.56MB, end 254.62MB, increase: 60.40KB
+2025-9-12 18:46:47 - debug: 填充脚本数据到 settings.json start, progress: 14%
+2025-9-12 18:46:47 - debug: // ---- build task 填充脚本数据到 settings.json ----
+2025-9-12 18:46:47 - debug: // ---- build task 填充脚本数据到 settings.json ---- (23ms)
+2025-9-12 18:46:47 - log: run build task 填充脚本数据到 settings.json success in 23 ms√, progress: 15%
+2025-9-12 18:46:47 - debug: [Build Memory track]: 填充脚本数据到 settings.json start:254.65MB, end 254.71MB, increase: 61.53KB
+2025-9-12 18:46:47 - debug: 整理部分构建选项内数据到 settings.json start, progress: 15%
+2025-9-12 18:46:47 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ----
+2025-9-12 18:46:47 - debug: // ---- build task 整理部分构建选项内数据到 settings.json ---- (33ms)
+2025-9-12 18:46:47 - log: run build task 整理部分构建选项内数据到 settings.json success in 33 ms√, progress: 16%
+2025-9-12 18:46:47 - debug: [Build Memory track]: 整理部分构建选项内数据到 settings.json start:254.74MB, end 254.91MB, increase: 179.42KB
+2025-9-12 18:46:47 - debug: web-desktop:(onBeforeCompressSettings) start..., progress: 16%
+2025-9-12 18:46:47 - debug: // ---- build task web-desktop：onBeforeCompressSettings ----
+2025-9-12 18:46:47 - debug: // ---- build task web-desktop：onBeforeCompressSettings ---- (23ms)
+2025-9-12 18:46:47 - debug: web-desktop:(onBeforeCompressSettings) in 23 ms ✓, progress: 17%
+2025-9-12 18:46:47 - debug: cocos-service:(onBeforeCompressSettings) start..., progress: 17%
+2025-9-12 18:46:47 - debug: // ---- build task cocos-service：onBeforeCompressSettings ----
+2025-9-12 18:46:47 - debug: // ---- build task cocos-service：onBeforeCompressSettings ---- (23ms)
+2025-9-12 18:46:47 - debug: cocos-service:(onBeforeCompressSettings) in 23 ms ✓, progress: 18%
+2025-9-12 18:46:47 - debug: 整理静态模板文件 start, progress: 18%
+2025-9-12 18:46:47 - debug: // ---- build task 整理静态模板文件 ----
+2025-9-12 18:46:47 - debug: // ---- build task 整理静态模板文件 ---- (38ms)
+2025-9-12 18:46:47 - log: run build task 整理静态模板文件 success in 38 ms√, progress: 20%
+2025-9-12 18:46:47 - debug: [Build Memory track]: 整理静态模板文件 start:255.13MB, end 253.07MB, increase: -2116.39KB
+2025-9-12 18:46:47 - debug: cocos-service:(onAfterCompressSettings) start..., progress: 20%
+2025-9-12 18:46:47 - debug: // ---- build task cocos-service：onAfterCompressSettings ----
+2025-9-12 18:46:47 - debug: // ---- build task cocos-service：onAfterCompressSettings ---- (24ms)
+2025-9-12 18:46:47 - debug: cocos-service:(onAfterCompressSettings) in 24 ms ✓, progress: 21%
+2025-9-12 18:46:47 - debug: web-desktop:(onBeforeCopyBuildTemplate) start..., progress: 21%
+2025-9-12 18:46:47 - debug: // ---- build task web-desktop：onBeforeCopyBuildTemplate ----
+2025-9-12 18:46:47 - debug: // ---- build task web-desktop：onBeforeCopyBuildTemplate ---- (33ms)
+2025-9-12 18:46:47 - debug: web-desktop:(onBeforeCopyBuildTemplate) in 33 ms ✓, progress: 22%
+2025-9-12 18:46:47 - debug: 给所有的资源加上 MD5 后缀 start, progress: 22%
+2025-9-12 18:46:47 - debug: // ---- build task 给所有的资源加上 MD5 后缀 ----
+2025-9-12 18:46:47 - debug: // ---- build task 给所有的资源加上 MD5 后缀 ---- (23ms)
+2025-9-12 18:46:47 - log: run build task 给所有的资源加上 MD5 后缀 success in 23 ms√, progress: 27%
+2025-9-12 18:46:47 - debug: [Build Memory track]: 给所有的资源加上 MD5 后缀 start:255.80MB, end 255.86MB, increase: 59.22KB
+2025-9-12 18:46:47 - debug: cocos-service:(onAfterBuild) start..., progress: 27%
+2025-9-12 18:46:47 - debug: // ---- build task cocos-service：onAfterBuild ----
+2025-9-12 18:46:48 - debug: // ---- build task cocos-service：onAfterBuild ---- (44ms)
+2025-9-12 18:46:48 - debug: cocos-service:(onAfterBuild) in 44 ms ✓, progress: 28%
+2025-9-12 18:46:48 - debug: adsense-h5g-plugin:(onAfterBuild) start..., progress: 28%
+2025-9-12 18:46:48 - debug: // ---- build task adsense-h5g-plugin：onAfterBuild ----
+2025-9-12 18:46:48 - debug: // ---- build task adsense-h5g-plugin：onAfterBuild ---- (24ms)
+2025-9-12 18:46:48 - debug: adsense-h5g-plugin:(onAfterBuild) in 24 ms ✓, progress: 29%
+2025-9-12 18:46:48 - log: Asset DB is resume!
+2025-9-12 18:46:48 - debug: builder:build-project-total (7560ms)
+2025-9-12 18:46:48 - warn: Missing class: 2e545g8alxLN4SVwMfnHjRQ
+2025-9-12 18:46:48 - debug: TypeError: Cannot read properties of null (reading 'constructor')    at Function._findComponents (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:54146:24)    at Function._findChildComponents (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:54178:18)    at Function._findChildComponents (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:54180:20)    at Scene.getComponentsInChildren (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\resources\3d\engine\bin\.cache\dev\editor\bundled\index.js:54785:18)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:4961    at Array.forEach (<anonymous>)    at collectCompsFromScene (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:4941)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:4215    at Array.forEach (<anonymous>)    at collectMetricFromScene (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:4203)    at collectMetricFromAsset (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:3569)    at C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:3270    at async Promise.all (index 25)    at collectMetricFromBundle (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:3156)    at collectMetricFromResult (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\metric.ccc:1:2950)    at BuildTask.addStatistics (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:2636)    at BuildTask.postBuild (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:6827)    at BuildTask.run (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\builder\index.ccc:1:5323)    at build (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\index.ccc:1:4259)    at Ipc.<anonymous> (C:\ProgramData\cocos\editors\Creator\3.8.6\resources\app.asar\builtin\builder\dist\worker\msg-util.ccc:1:210)
+2025-9-12 18:46:48 - debug: build success in 7560!
+2025-9-12 18:46:48 - debug: [Build Memory track]: builder:build-project-total start:258.44MB, end 255.22MB, increase: -3294.94KB
+2025-9-12 18:46:48 - debug: ================================ build -> run Task (web-desktop) Finished in (7 s)ms ================================
